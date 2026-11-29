@@ -80,7 +80,7 @@ const Contato = () => {
       </section>
 
       {/* Text Section */}
-      <section className="py-10 md:py-14 bg-linen">
+      <section className="py-10 md:py-14 bg-contato-banner">
         <div className="container-narrow text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -88,33 +88,33 @@ const Contato = () => {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
           >
-            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">
+            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-white leading-[1.3] mb-6">
               Por gentileza, use um dos 3 métodos de contato abaixo: por formulário, WhatsApp ou diretamente pelo e-mail/telefone.
             </h2>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">
+            <p className="text-white/70 leading-relaxed max-w-2xl mx-auto mb-8">
               Assim que recebermos sua mensagem, entraremos em contato com você logo que possível.
             </p>
           </motion.div>
         </div>
       </section>
 
-      <section className="container-full py-16 md:py-24">        
+      <section className="container-full py-16 md:py-24 bg-contato-banner">        
         <div className="grid gap-10 lg:grid-cols-3">
           <form onSubmit={onSubmit} className="space-y-4" noValidate>
             <div className="space-y-2">
-              <Label htmlFor="nome">Nome *</Label>
+              <Label htmlFor="nome" className="text-white">Nome *</Label>
               <Input id="nome" required maxLength={100} value={form.nome} onChange={set("nome")} />
             </div>
             <div className="space-y-2">
-              <Label htmlFor="email">E-mail</Label>
+              <Label htmlFor="email" className="text-white">E-mail</Label>
               <Input id="email" type="email" maxLength={255} value={form.email} onChange={set("email")} />
             </div>
             <div className="space-y-2">
-              <Label htmlFor="telefone">Telefone</Label>
+              <Label htmlFor="telefone" className="text-white">Telefone</Label>
               <Input id="telefone" type="tel" maxLength={30} value={form.telefone} onChange={set("telefone")} />
             </div>
             <div className="space-y-2">
-              <Label htmlFor="mensagem">Mensagem *</Label>
+              <Label htmlFor="mensagem" className="text-white">Mensagem *</Label>
               <Textarea id="mensagem" required rows={5} maxLength={2000} value={form.mensagem} onChange={set("mensagem")} />
             </div>
             <Button type="submit" disabled={sending} className="w-full">
@@ -133,15 +133,15 @@ const Contato = () => {
           <ul className="space-y-6">
             <li className="flex items-start gap-4">
               <Mail className="h-6 w-6 text-primary shrink-0" />
-              <div><p className="font-semibold">E-mail</p><p className="text-muted-foreground">{EMAIL}</p></div>
+              <div><p className="font-semibold text-white">E-mail</p><p className="text-white/70">{EMAIL}</p></div>
             </li>
             <li className="flex items-start gap-4">
               <Phone className="h-6 w-6 text-primary shrink-0" />
-              <div><p className="font-semibold">Telefone</p><p className="text-muted-foreground">{PHONE_DISPLAY}</p></div>
+              <div><p className="font-semibold text-white">Telefone</p><p className="text-white/70">{PHONE_DISPLAY}</p></div>
             </li>
             <li className="flex items-start gap-4">
               <Clock className="h-6 w-6 text-primary shrink-0" />
-              <div><p className="font-semibold">Horário de atendimento</p><p className="text-muted-foreground whitespace-pre-line">{HOURS}</p></div>
+              <div><p className="font-semibold text-white">Horário de atendimento</p><p className="text-white/70 whitespace-pre-line">{HOURS}</p></div>
             </li>
           </ul>
         </div>
