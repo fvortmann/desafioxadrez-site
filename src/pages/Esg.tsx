@@ -38,7 +38,7 @@ const Esg = () => {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: EASE }}
           >
-            <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground leading-[1.15] mb-8 md:mb-10">
+            <h2 className="font-serif text-3xl md:text-[2.5rem] text-foreground leading-[1.15] mb-8 md:mb-10">
               Apresentação de projeto social via lei de incentivo.
             </h2>
             <div className="mx-auto max-w-3xl space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground/85">
