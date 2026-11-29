@@ -133,8 +133,8 @@ const Contato = () => {
               <Label htmlFor="mensagem">Mensagem *</Label>
               <Textarea id="mensagem" required rows={5} maxLength={2000} value={form.mensagem} onChange={set("mensagem")} />
             </div>
-            <Button type="submit" disabled={sending} className="w-full">
-              {sending ? "Enviando..." : "Enviar"}
+            <Button type="submit" disabled={sending} size="lg">
+              {sending ? "Enviando..." : "Enviar via Form"}
             </Button>
           </form>
 
@@ -143,9 +143,9 @@ const Contato = () => {
             <img src="/imgs/WP.svg"  width="40%" height="40%" className="object-cover transition-opacity duration-700"/>
             <br/>
             <Label class="w-full mr-auto text-left" htmlFor="mensagemWA">Mensagem *</Label>            
-            <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada pelo WhatsApp" />
+            <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada." />
             <br/>
-            <Button type="button" size="lg" onClick={openWhatsApp}>Enviar Mensagem via WhatsApp</Button>
+            <Button type="button" size="lg" onClick={openWhatsApp}>Enviar via WhatsApp</Button>
           </div>
 
           <ul className="space-y-6">                        
