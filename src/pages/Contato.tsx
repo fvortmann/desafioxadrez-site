@@ -14,7 +14,7 @@ import { toast } from "sonner";
 const WHATSAPP_NUMBER = "5521999092345";
 const PHONE_DISPLAY = "(21) 9.9909-2345";
 const EMAIL = "contato.vpe@hotmail.com";
-const HOURS = "Segunda–Sexta: 09:00 – 12:00\nSábado: 09:00 – 17:00 · Domingo: Fechado";
+const HOURS = "Segunda – Sexta: 09:00 – 12:00 \nSábado: 09:00 – 17:00 \nDomingo: Fechado";
 
 const schema = z.object({
   nome: z.string().trim().min(1, "Informe seu nome").max(100),
@@ -62,7 +62,8 @@ const Contato = () => {
     <Layout>
 
       {/* Section Topo */}
-      <section className="relative h-[clamp(16rem,32vh,22rem)] md:h-[clamp(20rem,42vh,28rem)] overflow-hidden">
+      {/* section className="relative h-[clamp(16rem,32vh,22rem)] md:h-[clamp(20rem,42vh,28rem)] overflow-hidden" */}
+      <section className="relative h-[40vh] md:h-[55vh] overflow-hidden">
         <div className="absolute inset-0">
           <img src="/imgs/contato.jpg" className="w-full h-full object-cover transition-opacity duration-700"/>
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-charcoal/20 to-charcoal/10" />
