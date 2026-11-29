@@ -61,7 +61,7 @@ export const Footer = () => {
               </li>
               <li>
                 <p className="text-sm text-background/40 leading-relaxed">
-                  Tel./WhatsApp: +55 (21) 9.9909-2345
+                  +55 (21) 9.9909-2345
                 </p>
               </li>
             </ul>

@@ -12,7 +12,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 
 const WHATSAPP_NUMBER = "5521999092345";
-const PHONE_DISPLAY = "(21) 9.9909-2345";
+const PHONE_DISPLAY = "+55 (21) 9.9909-2345";
 const EMAIL = "contato.vpe@hotmail.com";
 const HOURS = "Segunda – Sexta: 09:00 – 12:00 \nSábado: 09:00 – 17:00 \nDomingo: Fechado";
 
