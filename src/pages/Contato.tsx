@@ -23,6 +23,10 @@ const schema = z.object({
   mensagem: z.string().trim().min(1, "Escreva sua mensagem").max(2000),
 });
 
+/**
+ * Comentário ...
+ */
+
 const empty = { nome: "", email: "", telefone: "", mensagem: "" };
 
 const Contato = () => {
@@ -107,7 +111,8 @@ const Contato = () => {
         </div>
       </section>
 
-      <section className="container-full py-16 md:py-24 bg-linen">        
+      {/* class 'bg-linen' na tag section para ficar fundo beje */}
+      <section className="container-full py-16 md:py-24">        
         <div className="grid gap-10 lg:grid-cols-3">          
           <form onSubmit={onSubmit} className="space-y-4" noValidate>
             <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Formulário:
@@ -133,10 +138,12 @@ const Contato = () => {
             </Button>
           </form>
 
-          <div className="flex flex-col items-center justify-start gap-6 text-center">            
+          <div className="flex flex-col items-center justify-start gap-6 text-center">
             <p className="text-muted-foreground leading-relaxed max-w-2xl mr-auto text-left mb-8"><span>●</span> WhatsApp:
             </p>
-            <img src="/imgs/WP.svg"  width="50%" height="50%" className="object-cover transition-opacity duration-700"/>
+            <img src="/imgs/WP.svg"  width="40%" height="40%" className="object-cover transition-opacity duration-700"/>
+            <br/>
+            Mensagem *
             <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada pelo WhatsApp" />
             <Button type="button" size="lg" onClick={openWhatsApp}>Enviar Mensagem via WhatsApp</Button>
           </div>
