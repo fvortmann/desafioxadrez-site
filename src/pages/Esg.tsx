@@ -123,7 +123,7 @@ const Contato = () => {
           
           <div><p className="font-semibold">Para acessar o projeto social, basta clicar na imagem de PDF ao lado:</p></div>
 
-          <div><img alt="apresentacao.pdf" src="/imgs/pdf.png" style="width: 80px; height: 135px; object-fit: contain; object-position: center center;"/></div>
+          <div><img alt="apresentacao.pdf" src="/imgs/pdf.png" style={{ width: 80, height: 135, objectFit: "contain", objectPosition: "center center" }}/></div>
         </div>
       </section>
     </Layout>

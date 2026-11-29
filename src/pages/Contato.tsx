@@ -142,7 +142,7 @@ const Contato = () => {
             <p className="text-muted-foreground leading-relaxed max-w-2xl mr-auto text-left mb-8"><span>●</span> WhatsApp:</p>
             <img src="/imgs/WP.svg"  width="40%" height="40%" className="object-cover transition-opacity duration-700"/>
             <br/>
-            <Label class="w-full mr-auto text-left" htmlFor="mensagemWA">Mensagem *</Label>            
+            <Label className="w-full mr-auto text-left" htmlFor="mensagemWA">Mensagem *</Label>            
             <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada." />
             <br/>
             <Button type="button" size="lg" onClick={openWhatsApp}>Enviar via WhatsApp</Button>
