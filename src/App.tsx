@@ -7,6 +7,7 @@ import { ScrollToTop } from "./components/ScrollToTop";
 import Index from "./pages/Index";
 import Products from "./pages/Products";
 import ProductDetail from "./pages/ProductDetail";
+import Esg from "./pages/Esg";
 import About from "./pages/About";
 import Cart from "./pages/Cart";
 import Checkout from "./pages/Checkout";
@@ -27,15 +28,9 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/products" element={<Products />} />
           <Route path="/product/:slug" element={<ProductDetail />} />
-          <Route path="/about" element={<About />} />
-          <Route
-            path="/esg"
-            element={<InstitutionalPage title="ESG" description="Conteúdo em breve." />}
-          />
-          <Route
-            path="/contato"
-            element={<Contato />}
-          />
+          <Route path="/fotos" element={<About />} />
+          <Route path="/esg" element={<Esg />} />
+          <Route path="/contato" element={<Contato />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/checkout" element={<Checkout />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
