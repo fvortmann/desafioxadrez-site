@@ -1,7 +1,9 @@
 import logoAsset from "@/assets/logo-desafio-de-xadrez.png";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import { collections } from "@/data/products";
+
+const WHATSAPP_NUMBER = "5521999092345";
+const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá! Gostaria de adicionar meu e-mail para informações sobre o Desafio de Xadrez.")}`;
 
 export const Footer = () => {
   return (
