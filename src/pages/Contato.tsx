@@ -62,12 +62,12 @@ const Contato = () => {
     <Layout>
 
       {/* Section Topo */}
-      <section className="relative h-[5vh] md:h-[5vh] overflow-hidden">
+      <section className="relative h-[40vh] md:h-[55vh] overflow-hidden">
         <div className="absolute inset-0">
           <img src="/imgs/contato.jpg" className="w-full h-full object-cover transition-opacity duration-700"/>
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-charcoal/20 to-charcoal/10" />
         </div>
-        <div className="relative container-full h-full flex flex-col justify-end pb-12 md:pb-16">
+        <div className="relative container-full h-full flex flex-col justify-end pb-12 md:pb-0">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
