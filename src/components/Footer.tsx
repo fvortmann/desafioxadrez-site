@@ -9,16 +9,29 @@ export const Footer = () => {
   return (
     <footer className="bg-foreground text-background">
       
-      {/* Main footer content */}
-      <div className="container-full py-12 md:py-16">
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">          
+
+      {/* Text */}
+      <div className="border-t border-background/10">
+        <div className="container-full py-6 flex flex-col md:flex-row justify-between items-center gap-4">
           
-           {/* Text */}
-          <div>            
+          {/*             
             <p className="mt-3 text-sm text-background/50 leading-relaxed max-w-xs">
               Lema 2026: Sozinhos vamos longe, mas juntos também somos mais rápidos e mais fortes.
             </p>
+           */}
+          
+          <p className="text-xs text-background/30">© {new Date().getFullYear()} - All rights reserved.</p>
+          <div className="flex gap-8">
+            <a href="#" className="text-xs text-background/30 hover:text-background/60 transition-colors duration-300">Privacy Policy</a>
+            <a href="#" className="text-xs text-background/30 hover:text-background/60 transition-colors duration-300">Terms of Service</a>
+            <a href="#" className="text-xs text-background/30 hover:text-background/60 transition-colors duration-300">Cookie Policy</a>
           </div>
+        </div>
+      </div>
+
+      {/* Main footer content */}
+      <div className="container-full py-12 md:py-16">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 border-t">
           
           {/* Explore */}
           <div>
