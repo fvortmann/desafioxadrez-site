@@ -102,14 +102,14 @@ export const Header = () => {
             </NavigationMenu>
 
             <Link
-              to="/about"
+              to="/fotos"
               className="inline-flex items-center gap-2 text-xs font-medium tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground transition-colors duration-300 link-underline"
             >
               <Camera className="w-4 h-4 shrink-0" aria-hidden="true" />
               FOTOS DE TORNEIOS
             </Link>
             {[
-              { to: "/about", label: "ESG", icon: Leaf },
+              { to: "/esg", label: "ESG", icon: Leaf },
               { to: "/contato", label: "CONTATO", icon: Mail },
             ].map((link) => (
               <Link
@@ -184,9 +184,9 @@ export const Header = () => {
                     INFORMAÇÕES
                   </p>
                   {[
-                    { to: "/about", label: "PROGRAMAÇÃO"},
-                    { to: "/about", label: "REGULAMENTO"},
-                    { to: "/contato", label: "INSCRIÇÕES"},
+                    { to: "/product", label: "PROGRAMAÇÃO"},
+                    { to: "/product", label: "REGULAMENTO"},
+                    { to: "/product", label: "INSCRIÇÕES"},
                   ].map((link, i) => (
                     <motion.div
                       key={link.label}
@@ -206,8 +206,8 @@ export const Header = () => {
                 </div>
                 <div className="pt-6 border-t border-border space-y-1">
                   {[
-                    { to: "/about", label: "FOTOS DE TORNEIOS", icon: Camera },
-                    { to: "/about", label: "ESG", icon: Leaf },
+                    { to: "/fotos", label: "FOTOS DE TORNEIOS", icon: Camera },
+                    { to: "/esg", label: "ESG", icon: Leaf },
                     { to: "/contato", label: "CONTATO", icon: Mail },
                   ].map((link, i) => (
                     <motion.div

@@ -48,17 +48,20 @@ export const Footer = () => {
               <h4 className="text-[11px] font-semibold tracking-[0.25em] uppercase text-background/40 mb-5">Menu</h4>
               <ul className="space-y-3">
                 <li>
-                  <Link to="/products" className="text-sm text-background/60 hover:text-background transition-colors duration-300">INÍCIO</Link>
+                  <Link to="/" className="text-sm text-background/60 hover:text-background transition-colors duration-300">INÍCIO</Link>
                 </li>
                 <li>
                   <Link to="/products" className="text-sm text-background/60 hover:text-background transition-colors duration-300">INFORMAÇÕES</Link>
                 </li>
                 <li>
-                  <Link to="/products" className="text-sm text-background/60 hover:text-background transition-colors duration-300">FOTOS DE TORNEIOS</Link>
+                  <Link to="/fotos" className="text-sm text-background/60 hover:text-background transition-colors duration-300">FOTOS DE TORNEIOS</Link>
                 </li>
                 <li>
-                  <Link to="/products" className="text-sm text-background/60 hover:text-background transition-colors duration-300">ESG</Link>
-                </li>              
+                  <Link to="/esg" className="text-sm text-background/60 hover:text-background transition-colors duration-300">ESG</Link>
+                </li>
+                <li>
+                  <Link to="/contato" className="text-sm text-background/60 hover:text-background transition-colors duration-300">CONTATO</Link>
+                </li>
               </ul>
             </div>
 
