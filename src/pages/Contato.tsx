@@ -140,7 +140,7 @@ const Contato = () => {
           </div>
 
           <ul className="space-y-6">                        
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">- Direto:</p>
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">📓📔🕕🏁📋📝🗳️Direto:</p>
             <li className="flex items-start gap-4">
               <Mail className="h-6 w-6 text-primary shrink-0" />
               <div><p className="font-semibold">E-mail</p><p className="text-muted-foreground">{EMAIL}</p></div>
