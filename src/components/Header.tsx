@@ -70,25 +70,31 @@ export const Header = () => {
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <ul className="grid w-[400px] gap-1 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px]">
-                      {informationCollections.map((collection) => (
-                        <li key={collection.id}>
+                      
+                        <li>
                           <NavigationMenuLink asChild>
-                            <Link
-                              to={`/products?collection=${collection.slug}`}
-                              className={cn(
-                                "block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground"
-                              )}
-                            >
-                              <div className="text-sm font-medium leading-none">
-                                {collection.name}
-                              </div>
-                              <p className="line-clamp-2 text-sm leading-snug text-muted-foreground">
-                                {collection.description}
-                              </p>
+                            <Link to="/products?collection=" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
+                              <div className="text-sm font-medium leading-none">Teste...</div>
                             </Link>
                           </NavigationMenuLink>
                         </li>
-                      ))}
+
+                        <li>
+                          <NavigationMenuLink asChild>
+                            <Link to="/products?collection=" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
+                              <div className="text-sm font-medium leading-none">Teste...</div>
+                            </Link>
+                          </NavigationMenuLink>
+                        </li>
+
+                        <li>
+                          <NavigationMenuLink asChild>
+                            <Link to="/products?collection=" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
+                              <div className="text-sm font-medium leading-none">Teste...</div>
+                            </Link>
+                          </NavigationMenuLink>
+                        </li>
+                      
                     </ul>
                   </NavigationMenuContent>
                 </NavigationMenuItem>
