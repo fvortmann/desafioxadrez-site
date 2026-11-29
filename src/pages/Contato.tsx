@@ -154,12 +154,7 @@ const Contato = () => {
           </div>
 
           <ul className="space-y-6">                        
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-label="Círculo">
-                <circle cx="12" cy="12" r="9"></circle>
-              </svg>
-              Direto:
-            </p>
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-label="Círculo"><circle cx="12" cy="12" r="9"></circle></svg>Direto:</p>
             <li className="flex items-start gap-4">
               <Mail className="h-6 w-6 text-primary shrink-0" />
               <div><p className="font-semibold">E-mail</p><p className="text-muted-foreground">{EMAIL}</p></div>
