@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { z } from "zod";
-import { Mail, Phone, Clock, MessageCircle } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Mail, Phone, Clock, MessageCircle, ArrowRight, ArrowDown, Instagram } from "lucide-react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Layout } from "@/components/Layout";
 import { Button } from "@/components/ui/button";
