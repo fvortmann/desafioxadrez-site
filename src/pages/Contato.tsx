@@ -58,6 +58,24 @@ const Contato = () => {
 
   return (
     <Layout>
+
+      <section className="relative h-[40vh] md:h-[55vh] overflow-hidden">
+        <div className="absolute inset-0">
+          <img src="/imgs/contato.jpg" className="w-full h-full object-cover transition-opacity duration-700"/>
+          <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-charcoal/20 to-charcoal/10" />
+        </div>
+        <div className="relative container-full h-full flex flex-col justify-end pb-12 md:pb-16">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+          >            
+            <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">Contato</h1>            
+          </motion.div>
+        </div>
+      </section>
+
+
       <section className="container-full py-16 md:py-24">
         <h1 className="font-serif text-4xl md:text-6xl font-bold text-foreground mb-10">CONTATO</h1>
         <div className="grid gap-10 lg:grid-cols-3">
