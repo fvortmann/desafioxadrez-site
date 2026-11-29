@@ -169,7 +169,10 @@ const Index = () => {
               size="lg"
               className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto"
             >
-              <Link to="/esg">Veja mais projetos.<ArrowRight className="ml-3 w-4 h-4" /></Link>
+              <Link to="/esg">
+                Veja mais projetos.
+                <ArrowRight className="ml-3 w-4 h-4" />
+              </Link>
             </Button>
           </motion.div>
         </div>
