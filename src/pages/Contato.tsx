@@ -122,7 +122,7 @@ const Contato = () => {
             </Button>
           </form>
 
-          <div className="flex flex-col items-center justify-center gap-6 text-center">            
+          <div className="flex flex-col items-center justify-start gap-6 text-center">            
             <img src="/imgs/WP.svg"  width="50%" height="50%" className="object-cover transition-opacity duration-700"/>
             <Textarea id="mensagemWA" required rows={4} maxLength={2000}/>
             <Button asChild size="lg">
