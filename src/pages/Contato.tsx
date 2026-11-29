@@ -62,7 +62,7 @@ const Contato = () => {
     <Layout>
 
       {/* Section Topo */}
-      <section className="relative h-[40vh] md:h-[55vh] overflow-hidden">
+      <section className="relative h-[clamp(18rem,35vh,24rem)] md:h-[clamp(22rem,45vh,30rem)] overflow-hidden">
         <div className="absolute inset-0">
           <img src="/imgs/contato.jpg" className="w-full h-full object-cover transition-opacity duration-700"/>
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-charcoal/20 to-charcoal/10" />
