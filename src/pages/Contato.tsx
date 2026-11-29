@@ -93,7 +93,7 @@ const Contato = () => {
       </section>
 
       {/* Text Section */}
-      <section className="py-10 md:py-14 bg-linen">
+      <section className="py-5 md:py-7 bg-linen">
         <div className="container-narrow text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -112,7 +112,7 @@ const Contato = () => {
       </section>
 
       {/* class 'bg-linen' na tag section para ficar fundo beje */}
-      <section className="container-full py-16 md:py-24">        
+      <section className="container-full py-8 md:py-12">        
         <div className="grid gap-10 lg:grid-cols-3">          
           <form onSubmit={onSubmit} className="space-y-4" noValidate>
             <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Formulário:
@@ -142,7 +142,7 @@ const Contato = () => {
             <p className="text-muted-foreground leading-relaxed max-w-2xl mr-auto text-left mb-8"><span>●</span> WhatsApp:</p>
             <img src="/imgs/WP.svg"  width="40%" height="40%" className="object-cover transition-opacity duration-700"/>
             <br/>
-            <Label htmlFor="mensagemWA">Mensagem *</Label>            
+            <Label class="w-full mr-auto text-left" htmlFor="mensagemWA">Mensagem *</Label>            
             <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada pelo WhatsApp" />
             <Button type="button" size="lg" onClick={openWhatsApp}>Enviar Mensagem via WhatsApp</Button>
           </div>
