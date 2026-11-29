@@ -81,13 +81,12 @@ export const Footer = () => {
               </ul>
             </div>
 
-            {/* Support */}
+            {/* Newsletter */}
             <div className="max-w-sm w-full">
                 <p className="text-[10px] font-semibold tracking-[0.3em] uppercase text-background/40 mb-3">
-                  {/* Newsletter */}
+                  Newsletter
                 </p>
-                <form className="flex gap-0 w-full" onSubmit={(e) => e.preventDefault()}>
-                  {/* 
+                <form className="flex gap-0 w-full" onSubmit={(e) => e.preventDefault()}>                  
                   <input
                     type="email"
                     placeholder="Informe seu email"
@@ -101,7 +100,6 @@ export const Footer = () => {
                   >
                     <ArrowRight className="w-4 h-4" />
                   </button>
-                  */}
                 </form>
               </div>
 

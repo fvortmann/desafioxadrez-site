@@ -102,7 +102,7 @@ const Contato = () => {
             transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
           >
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">
-              Por gentileza, use um dos 3 métodos de contato abaixo: por formulário, WhatsApp ou diretamente pelo e-mail/telefone.
+              Por gentileza, use um dos 3 métodos de contato abaixo: Formulário, WhatsApp ou Outras Formas.
             </h2>
             <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">
               Assim que recebermos sua mensagem, entraremos em contato com você logo que possível.
@@ -149,7 +149,7 @@ const Contato = () => {
           </div>
 
           <ul className="space-y-6">                        
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Direto:</p>
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Outras Formas:</p>
             <li className="flex items-start gap-4">
               <Mail className="h-6 w-6 text-primary shrink-0" />
               <div><p className="font-semibold">E-mail</p><p className="text-muted-foreground">{EMAIL}</p></div>
