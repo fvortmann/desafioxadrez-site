@@ -8,15 +8,15 @@ const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá!
 export const Footer = () => {
   return (
     <footer className="bg-foreground text-background">
-      
 
       {/* Text */}
-      <div>
-        <div className="container-full py-3 flex flex-col md:flex-row justify-center items-center">                    
-          <p className="mt-3 text-sm text-background/50">
+      {/* container-full py-3 flex flex-col md:flex-row justify-center items-center */}
+      <div className="border-t border-background/10">
+        <div className="container-full py-3 justify-center items-center text-sm text-background/50">
+          <center>
               Realização: Associação Esportiva Vencer Pela Estratégia / CNPJ: 16.924.853/0001-50 <br/>
               Organização: Professor Wagner Vortmann / CNPJ: 44.991.869/0001-10
-          </p>          
+          </center>
         </div>
       </div>
 
