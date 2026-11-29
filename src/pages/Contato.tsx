@@ -11,10 +11,10 @@ import { Label } from "@/components/ui/label";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 
-const WHATSAPP_NUMBER = "552182320002";
-const PHONE_DISPLAY = "(21) 8232-0002";
-const EMAIL = "mail@hotmail.com";
-const HOURS = "Mon–Fri: 9AM – 7PM\nSat: 9AM – 5PM · Sun: Closed";
+const WHATSAPP_NUMBER = "5521999092345";
+const PHONE_DISPLAY = "(21) 9.9909-2345";
+const EMAIL = "contato.vpe@hotmail.com";
+const HOURS = "Segunda–Sexta: 09:00 – 12:00\nSábado: 09:00 – 17:00 · Domingo: Fechado";
 
 const schema = z.object({
   nome: z.string().trim().min(1, "Informe seu nome").max(100),
@@ -62,7 +62,7 @@ const Contato = () => {
     <Layout>
 
       {/* Section Topo */}
-      <section className="relative h-[clamp(18rem,35vh,24rem)] md:h-[clamp(22rem,45vh,30rem)] overflow-hidden">
+      <section className="relative h-[clamp(16rem,32vh,22rem)] md:h-[clamp(20rem,42vh,28rem)] overflow-hidden">
         <div className="absolute inset-0">
           <img src="/imgs/contato.jpg" className="w-full h-full object-cover transition-opacity duration-700"/>
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-charcoal/20 to-charcoal/10" />
