@@ -28,6 +28,7 @@ const empty = { nome: "", email: "", telefone: "", mensagem: "" };
 const Contato = () => {
   const [form, setForm] = useState(empty);
   const [sending, setSending] = useState(false);
+  const [waMsg, setWaMsg] = useState("");
 
   const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -56,7 +57,15 @@ const Contato = () => {
   const set = (k: keyof typeof empty) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
     setForm({ ...form, [k]: e.target.value });
 
-  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá! Gostaria de informações sobre o Desafio de Xadrez.")}`;
+  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg.trim())}`;
+
+  const openWhatsApp = () => {
+    if (!waMsg.trim()) {
+      toast.error("Digite uma mensagem antes de enviar pelo WhatsApp.");
+      return;
+    }
+    window.open(waUrl, "_blank", "noopener,noreferrer");
+  };
 
   return (
     <Layout>
@@ -124,10 +133,8 @@ const Contato = () => {
 
           <div className="flex flex-col items-center justify-start gap-6 text-center">            
             <img src="/imgs/WP.svg"  width="50%" height="50%" className="object-cover transition-opacity duration-700"/>
-            <Textarea id="mensagemWA" required rows={4} maxLength={2000}/>
-            <Button asChild size="lg">
-              <a href={waUrl} target="_blank" rel="noopener noreferrer">Enviar Mensagem via WhatsApp</a>
-            </Button>
+            <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada pelo WhatsApp" />
+            <Button type="button" size="lg" onClick={openWhatsApp}>Enviar Mensagem via WhatsApp</Button>
           </div>
 
           <ul className="space-y-6">
