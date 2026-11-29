@@ -105,8 +105,7 @@ const Contato = () => {
             </Button>
           </form>
 
-          <div className="flex flex-col items-center justify-center gap-6 text-center">
-            <! -- MessageCircle className="h-40 w-40 text-primary" strokeWidth={1.2} aria-label="WhatsApp" / -->
+          <div className="flex flex-col items-center justify-center gap-6 text-center">            
             <img src="/imgs/WP.svg"  width="50%" height="50%" className="object-cover transition-opacity duration-700"/>
             <Button asChild size="lg">
               <a href={waUrl} target="_blank" rel="noopener noreferrer">Enviar Mensagem via WhatsApp</a>
