@@ -16,9 +16,6 @@ export const Footer = () => {
           <p className="mt-3 text-sm text-background/50 leading-relaxed max-w-xs">
               Lema 2026: Sozinhos vamos longe, mas juntos também somos mais rápidos e mais fortes.
           </p>          
-          <p className="text-xs text-background/30">
-            Lema 2026: Sozinhos vamos longe, mas juntos também somos mais rápidos e mais fortes.
-          </p>          
         </div>
       </div>
 

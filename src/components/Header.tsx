@@ -74,7 +74,7 @@ export const Header = () => {
                         <li>
                           <NavigationMenuLink asChild>
                             <Link to="/products?collection=" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
-                              <div className="text-sm font-medium leading-none">Teste...</div>
+                              <div className="text-sm font-medium leading-none">Programação</div>
                             </Link>
                           </NavigationMenuLink>
                         </li>
@@ -82,7 +82,7 @@ export const Header = () => {
                         <li>
                           <NavigationMenuLink asChild>
                             <Link to="/products?collection=" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
-                              <div className="text-sm font-medium leading-none">Teste...</div>
+                              <div className="text-sm font-medium leading-none">Regulamento</div>
                             </Link>
                           </NavigationMenuLink>
                         </li>
@@ -90,7 +90,7 @@ export const Header = () => {
                         <li>
                           <NavigationMenuLink asChild>
                             <Link to="/products?collection=" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
-                              <div className="text-sm font-medium leading-none">Teste...</div>
+                              <div className="text-sm font-medium leading-none">Inscrições</div>
                             </Link>
                           </NavigationMenuLink>
                         </li>
