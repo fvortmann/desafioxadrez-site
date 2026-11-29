@@ -79,9 +79,26 @@ const Contato = () => {
         </div>
       </section>
 
+      {/* Text Section */}
+      <section className="py-10 md:py-14 bg-linen">
+        <div className="container-narrow text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+          >
+            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">
+              Por gentileza, use um dos 3 métodos de contato abaixo: por formulário, WhatsApp ou diretamente pelo e-mail/telefone.
+            </h2>
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">
+              Assim que recebermos sua mensagem, entraremos em contato com você logo que possível.
+            </p>
+          </motion.div>
+        </div>
+      </section>
 
-      <section className="container-full py-16 md:py-24">
-        <h1 className="font-serif text-4xl md:text-6xl font-bold text-foreground mb-10">CONTATO</h1>
+      <section className="container-full py-16 md:py-24">        
         <div className="grid gap-10 lg:grid-cols-3">
           <form onSubmit={onSubmit} className="space-y-4" noValidate>
             <div className="space-y-2">
@@ -107,7 +124,7 @@ const Contato = () => {
 
           <div className="flex flex-col items-center justify-center gap-6 text-center">            
             <img src="/imgs/WP.svg"  width="50%" height="50%" className="object-cover transition-opacity duration-700"/>
-            <Textarea id="mensagemWA" required rows={5} maxLength={2000}/>
+            <Textarea id="mensagemWA" required rows={4} maxLength={2000}/>
             <Button asChild size="lg">
               <a href={waUrl} target="_blank" rel="noopener noreferrer">Enviar Mensagem via WhatsApp</a>
             </Button>
