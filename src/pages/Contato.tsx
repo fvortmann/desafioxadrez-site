@@ -110,15 +110,7 @@ const Contato = () => {
       <section className="container-full py-16 md:py-24 bg-linen">        
         <div className="grid gap-10 lg:grid-cols-3">          
           <form onSubmit={onSubmit} className="space-y-4" noValidate>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">              
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Formulário">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-                <line x1="10" y1="9" x2="8" y2="9"></line>
-              </svg>
-              Formulário:
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Formulário:
             </p>
             <div className="space-y-2">
               <Label htmlFor="nome">Nome *</Label>
@@ -142,7 +134,7 @@ const Contato = () => {
           </form>
 
           <div className="flex flex-col items-center justify-start gap-6 text-center">            
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span>WhatsApp:
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> WhatsApp:
             </p>
             <img src="/imgs/WP.svg"  width="50%" height="50%" className="object-cover transition-opacity duration-700"/>
             <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada pelo WhatsApp" />
@@ -150,7 +142,7 @@ const Contato = () => {
           </div>
 
           <ul className="space-y-6">                        
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>○</span>Direto:</p>
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Direto:</p>
             <li className="flex items-start gap-4">
               <Mail className="h-6 w-6 text-primary shrink-0" />
               <div><p className="font-semibold">E-mail</p><p className="text-muted-foreground">{EMAIL}</p></div>
