@@ -60,7 +60,7 @@ export const Header = () => {
             >
               <House className="w-4 h-4 shrink-0" aria-hidden="true" />
               INÍCIO
-            </Link>
+            </Link>            
             <NavigationMenu>
               <NavigationMenuList>
                 <NavigationMenuItem>
@@ -183,19 +183,23 @@ export const Header = () => {
                     <Info className="w-4 h-4 shrink-0" aria-hidden="true" />
                     INFORMAÇÕES
                   </p>
-                  {informationCollections.map((collection, i) => (
+                  {[
+                    { to: "/about", label: "PROGRAMAÇÃO"},
+                    { to: "/about", label: "REGULAMENTO"},
+                    { to: "/contato", label: "INSCRIÇÕES"},
+                  ].map((link, i) => (
                     <motion.div
-                      key={collection.id}
+                      key={link.label}
                       initial={{ opacity: 0, x: -10 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: i * 0.05 }}
                     >
                       <Link
-                        to={`/products?collection=${collection.slug}`}
+                        to={link.to}
                         className="block px-2 py-2.5 text-sm hover:bg-accent transition-colors duration-300"
                         onClick={() => setMobileMenuOpen(false)}
                       >
-                        {collection.name}
+                        {link.label}
                       </Link>
                     </motion.div>
                   ))}
@@ -205,7 +209,6 @@ export const Header = () => {
                     { to: "/about", label: "FOTOS DE TORNEIOS", icon: Camera },
                     { to: "/about", label: "ESG", icon: Leaf },
                     { to: "/contato", label: "CONTATO", icon: Mail },
-                    { to: "/cart", label: "Shopping Bag", icon: ShoppingBag },
                   ].map((link, i) => (
                     <motion.div
                       key={link.label}
