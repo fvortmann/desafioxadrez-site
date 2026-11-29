@@ -109,6 +109,7 @@ const Contato = () => {
 
       <section className="container-full py-16 md:py-24 bg-linen">        
         <div className="grid gap-10 lg:grid-cols-3">
+          <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">Método Formulário:</p>
           <form onSubmit={onSubmit} className="space-y-4" noValidate>
             <div className="space-y-2">
               <Label htmlFor="nome">Nome *</Label>
@@ -132,12 +133,14 @@ const Contato = () => {
           </form>
 
           <div className="flex flex-col items-center justify-start gap-6 text-center">            
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">Método WhatsApp:</p>
             <img src="/imgs/WP.svg"  width="50%" height="50%" className="object-cover transition-opacity duration-700"/>
             <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada pelo WhatsApp" />
             <Button type="button" size="lg" onClick={openWhatsApp}>Enviar Mensagem via WhatsApp</Button>
           </div>
 
-          <ul className="space-y-6">
+          <ul className="space-y-6">                        
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">Método Direto:</p>
             <li className="flex items-start gap-4">
               <Mail className="h-6 w-6 text-primary shrink-0" />
               <div><p className="font-semibold">E-mail</p><p className="text-muted-foreground">{EMAIL}</p></div>
