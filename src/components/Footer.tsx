@@ -12,9 +12,10 @@ export const Footer = () => {
 
       {/* Text */}
       <div>
-        <div className="container-full py-6 flex flex-col md:flex-row justify-between items-center gap-4">                    
-          <p className="mt-3 text-sm text-background/50 leading-relaxed max-w-xs">
-              Lema 2026: Sozinhos vamos longe, mas juntos também somos mais rápidos e mais fortes.
+        <div className="container-full py-3 flex flex-col md:flex-row justify-center items-center">                    
+          <p className="mt-3 text-sm text-background/50">
+              Realização: Associação Esportiva Vencer Pela Estratégia / CNPJ: 16.924.853/0001-50 <br/>
+              Organização: Professor Wagner Vortmann / CNPJ: 44.991.869/0001-10
           </p>          
         </div>
       </div>
