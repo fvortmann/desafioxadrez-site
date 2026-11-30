@@ -41,7 +41,7 @@ const Esg = () => {
             <h2 className="font-serif text-3xl md:text-[2.5rem] text-foreground leading-[1.15] mb-8 md:mb-10">
               Apresentação de projeto social via lei de incentivo.
             </h2>
-            <div className="mx-auto max-w-3xl space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground/85">
+            <div className="mx-auto max-w-3xl space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
               <p>
                 Trata-se de um projeto esportivo que ensina o jogo Xadrez em Escolas
                 públicas de forma gratuita.
