@@ -81,13 +81,7 @@ const Programacao = () => {
                 2° Lugar: Medalha de prata <br/>
                 3° Lugar: Medalha de Bronze <br/>
                 4° Lugar em diante - Medalha de participação.
-              </h2>
-              <p className="text-muted-foreground leading-relaxed mb-8 max-w-md mx-auto md:mx-0">
-                1° Lugar: Medalha de ouro <br/>
-                2° Lugar: Medalha de prata <br/>
-                3° Lugar: Medalha de Bronze <br/>
-                4° Lugar em diante - Medalha de participação.
-              </p>              
+              </h2>              
             </motion.div>
           </div>
         </div>
@@ -142,8 +136,10 @@ const Programacao = () => {
             className="text-center mb-20"
           >
             <h2 className="font-serif text-4xl md:text-5xl text-foreground">
-              Horários das Partidas <br/>
-              14h30 - Congresso Técnico
+              Horários das Partidas
+            </h2>
+            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+              ( 14h30 - Congresso Técnico )
             </h2>
           </motion.div>
 
@@ -153,19 +149,19 @@ const Programacao = () => {
                 title: "Partida",
                 number: "º",
                 description:
-                  "1° Rodada \n 2° Rodada \n 3° Rodada \n 4° Rodada \n 5° Rodada",
+                  "1° Rodada <br/> 2° Rodada <br/> 3° Rodada <br/> 4° Rodada <br/> 5° Rodada",
               },
               {
                 title: "Início",
                 number: "º",
                 description:
-                  "15h00 \n 15h40 \n 16h20 \n 17h00 \n 17h30",
+                  "15h00 <br/> 15h40 <br/> 16h20 <br/> 17h00 <br/> 17h30",
               },
               {
                 title: "Fim",
                 number: "º",
                 description:
-                  "15h30 \n 16h10 \n 16h50 \n 17h30 \n 18h00",
+                  "15h30 <br/> 16h10 <br/> 16h50 <br/> 17h30 <br/> 18h00",
               },
             ].map((value, i) => (
               <motion.div
@@ -176,12 +172,12 @@ const Programacao = () => {
                 transition={{ duration: 0.7, delay: i * 0.15 }}
                 className="text-center"
               >
-                <span className="text-[11px] font-semibold tracking-[0.3em] text-primary/50 mb-4 block">
+                {/*<span className="text-[11px] font-semibold tracking-[0.3em] text-primary/50 mb-4 block">
                   {value.number}
-                </span>
-                <h3 className="font-serif text-2xl text-foreground mb-5">
+                </span> */}
+                <h2 className="font-serif text-2xl text-foreground mb-5">
                   {value.title}
-                </h3>
+                </h2>
                 <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
                 <p className="text-muted-foreground leading-[1.8]">
                   {value.description}
