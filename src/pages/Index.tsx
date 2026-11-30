@@ -85,7 +85,7 @@ const Index = () => {
                 size="lg"
                 className="rounded-none px-10 py-6 text-base tracking-[0.15em] uppercase btn-premium"
               >
-                <Link to="/products">
+                <Link to="/inscricoes">
                   INSCRIÇÕES
                   <ArrowRight className="ml-3 w-4 h-4" />
                 </Link>

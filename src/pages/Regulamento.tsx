@@ -178,7 +178,7 @@ Siga os passos 1 e 2 para realizar a inscrição no Torneio:
 <br/><br/>
 Passo 1:
 <br/><br/>
-Preencher formulário de inscrição na página de "<a href="/inscricoes">Inscrições</a>"<br/>
+Preencher formulário de inscrição na página de "<a href="/inscricoes"><b>Inscrições</b></a>"<br/>
 (Dados do atleta e do Responsável).
 <br/><br/>
 Passo 2:
