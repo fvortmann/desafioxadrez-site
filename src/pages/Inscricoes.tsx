@@ -87,84 +87,61 @@ const Inscricoes = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] as const }}
           >            
-            <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">Contato</h1>            
+            <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">Inscrições</h1>            
           </motion.div>
         </div>
       </section>
 
       {/* Text Section */}
-      <section className="py-5 md:py-7 bg-linen">
+      <section className="py-10 md:py-14 bg-linen">
         <div className="container-narrow text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+            transition={{ duration: 0.8, ease: EASE }}
           >
-            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">
-              Por gentileza, use um dos 3 métodos de contato abaixo: Formulário, WhatsApp ou Outras Formas.
+            <h2 className="font-serif text-3xl md:text-[2.5rem] text-foreground leading-[1.15] mb-8 md:mb-10">
+              As inscrições serão através do "Google Forms" por meio do botão abaixo:
             </h2>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">
-              Assim que recebermos sua mensagem, entraremos em contato com você logo que possível.
-            </p>
+            <div className="mx-auto max-w-3xl space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
+              
+              <Button asChild variant="outline" size="lg" className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto">
+                <Link to="https://forms.gle/HcQH4sU5BVHoNKpb6" target="_blank">Click aqui para fazer a inscrição no Torneio de Xadrez!<ArrowRight className="ml-3 w-4 h-4" /></Link>
+              </Button>
+
+              <p>*O botão acima trata de informações de dados do/a atleta, dados do responsável e envio de comprovante de pagamento da taxa de inscrição no torneio.</p>
+
+              <p>Atenção: Você será direcionado para o site do Google Formulários.</p>
+
+            </div>
           </motion.div>
         </div>
       </section>
 
-      {/* class 'bg-linen' na tag section para ficar fundo beje */}
-      <section className="container-full py-8 md:py-12">        
-        <div className="grid gap-10 lg:grid-cols-3">          
-          <form onSubmit={onSubmit} className="space-y-4" noValidate>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Formulário:
-            </p>
-            <div className="space-y-2">
-              <Label htmlFor="nome">Nome *</Label>
-              <Input id="nome" required maxLength={100} value={form.nome} onChange={set("nome")} />
+      {/* NF */}
+      <section className="py-10 md:py-14 bg-linen">
+        <div className="container-narrow text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.8, ease: EASE }}
+          >
+            <h2 className="font-serif text-3xl md:text-[2.5rem] text-foreground leading-[1.15] mb-8 md:mb-10">
+              Para emissão de Nota Fiscal, favor solicitar via página de contato.
+            </h2>
+            <div className="mx-auto max-w-3xl space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
+              
+              <Button asChild variant="outline" size="lg" className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto">
+                <Link to="/contato" target="_blank">Páginca de Contato<ArrowRight className="ml-3 w-4 h-4" /></Link>
+              </Button>
+              
             </div>
-            <div className="space-y-2">
-              <Label htmlFor="email">E-mail</Label>
-              <Input id="email" type="email" maxLength={255} value={form.email} onChange={set("email")} />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="telefone">Telefone</Label>
-              <Input id="telefone" type="tel" maxLength={30} value={form.telefone} onChange={set("telefone")} />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="mensagem">Mensagem *</Label>
-              <Textarea id="mensagem" required rows={5} maxLength={2000} value={form.mensagem} onChange={set("mensagem")} />
-            </div>
-            <Button type="submit" disabled={sending} size="lg">
-              {sending ? "Enviando..." : "Enviar via Form"}
-            </Button>
-          </form>
-
-          <div className="flex flex-col items-center justify-start gap-0 text-center">
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mr-auto text-left mb-8"><span>●</span> WhatsApp:</p>
-            <img src="/imgs/WP.svg"  width="40%" height="40%" className="object-cover transition-opacity duration-700"/>
-            <br/>
-            <Label className="w-full mr-auto text-left" htmlFor="mensagemWA">Mensagem *</Label>            
-            <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada." />
-            <br/>
-            <Button type="button" size="lg" onClick={openWhatsApp}>Enviar via WhatsApp</Button>
-          </div>
-
-          <ul className="space-y-6">                        
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Outras Formas:</p>
-            <li className="flex items-start gap-4">
-              <Mail className="h-6 w-6 text-primary shrink-0" />
-              <div><p className="font-semibold">E-mail</p><p className="text-muted-foreground">{EMAIL}</p></div>
-            </li>
-            <li className="flex items-start gap-4">
-              <Phone className="h-6 w-6 text-primary shrink-0" />
-              <div><p className="font-semibold">Telefone</p><p className="text-muted-foreground">{PHONE_DISPLAY}</p></div>
-            </li>
-            <li className="flex items-start gap-4">
-              <Clock className="h-6 w-6 text-primary shrink-0" />
-              <div><p className="font-semibold">Horário de atendimento</p><p className="text-muted-foreground whitespace-pre-line">{HOURS}</p></div>
-            </li>
-          </ul>
+          </motion.div>
         </div>
       </section>
+
     </Layout>
   );
 };
