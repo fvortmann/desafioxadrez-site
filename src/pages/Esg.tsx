@@ -92,6 +92,35 @@ const Esg = () => {
           </motion.div>
         </div>
       </section>
+
+       {/* Acesso ao PDF 2 */}
+      <section className="py-10 md:py-14 overflow-x-hidden">
+        <div className="container-full">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.8, ease: EASE }}
+            className="grid items-center gap-8 lg:grid-cols-2 lg:gap-14"
+          >
+            <p className="text-xl md:text-2xl lg:text-3xl font-semibold text-foreground leading-snug text-center lg:text-left">
+              Para acessar o projeto social, basta clicar na imagem de PDF.
+            </p>
+
+            <div className="flex justify-center lg:justify-end">
+              <div className="flex items-center gap-5 rounded-2xl border border-border bg-card px-6 py-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:gap-7 md:px-9 md:py-7">
+                <a href="/apresentacao.pdf"><img alt="apresentacao.pdf" src="/imgs/pdf.png" className="h-28 w-auto shrink-0 md:h-36"/></a>
+                <div className="text-right">
+                  <p className="font-serif text-2xl md:text-4xl text-foreground leading-none">Apresentação em PDF</p>
+                  <p className="mt-2 text-sm md:text-base text-muted-foreground">Projeto social via lei de incentivo</p>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+
     </Layout>
   );
 };
