@@ -1,11 +1,8 @@
-import { useState } from "react";
-import { z } from "zod";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Layout } from "@/components/Layout";
 import { Button } from "@/components/ui/button";
-import { toast } from "sonner";
 
 const EASE = [0.25, 0.46, 0.45, 0.94] as const;
 
@@ -33,7 +30,7 @@ const Inscricoes = () => {
       </section>
 
       {/* Text Section */}
-      <section className="py-10 md:py-14 bg-linen">
+      <section className="py-5 md:py-7 bg-linen">
         <div className="container-narrow text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -42,25 +39,24 @@ const Inscricoes = () => {
             transition={{ duration: 0.8, ease: EASE }}
           >
             <h2 className="font-serif text-3xl md:text-[2.5rem] text-foreground leading-[1.15] mb-8 md:mb-10">
-              As inscrições serão através do "Google Forms" por meio do botão abaixo:
+              As inscrições são através do "Google Forms" por meio do botão abaixo:
             </h2>
-            <div className="mx-auto max-w-3xl space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
-              
-              <Button asChild variant="outline" size="lg" className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto">
-                <Link to="https://forms.gle/HcQH4sU5BVHoNKpb6" target="_blank">Click aqui para fazer a inscrição no Torneio de Xadrez!<ArrowRight className="ml-3 w-4 h-4" /></Link>
-              </Button>
 
+            <Button asChild variant="outline" size="lg" className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto">
+              <Link to="https://forms.gle/HcQH4sU5BVHoNKpb6" target="_blank">Click aqui para fazer a inscrição!<ArrowRight className="ml-3 w-4 h-4" /></Link>
+            </Button>
+
+            <div className="mx-auto space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
               <p>*O botão acima trata de informações de dados do/a atleta, dados do responsável e envio de comprovante de pagamento da taxa de inscrição no torneio.</p>
-
               <p>Atenção: Você será direcionado para o site do Google Formulários.</p>
-
             </div>
+
           </motion.div>
         </div>
       </section>
 
       {/* NF */}
-      <section className="py-10 md:py-14 bg-linen">
+      <section className="py-5 md:py-7">
         <div className="container-narrow text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
