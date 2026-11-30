@@ -151,7 +151,7 @@ const Programacao = () => {
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: i * 0.15 }}
+                transition={{ duration: 0.7, delay: 0.15 }}
                 className="text-center"
               >
                 <h2 className="font-serif text-2xl text-foreground mb-5">Partida</h2>
@@ -163,7 +163,7 @@ const Programacao = () => {
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: i * 0.15 }}
+                transition={{ duration: 0.7, delay: 0.30 }}
                 className="text-center"
               >
                 <h2 className="font-serif text-2xl text-foreground mb-5">Início</h2>
@@ -175,7 +175,7 @@ const Programacao = () => {
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: i * 0.15 }}
+                transition={{ duration: 0.7, delay: 45 }}
                 className="text-center"
               >
                 <h2 className="font-serif text-2xl text-foreground mb-5">Fim</h2>
