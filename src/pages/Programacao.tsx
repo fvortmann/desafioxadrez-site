@@ -213,7 +213,9 @@ const Programacao = () => {
             </h2>
             <span>&nbsp;</span>
             <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+              <p className="text-muted-foreground leading-[1.8]">
               Jogam com suas respectivas idades.
+              </p>
             </h2>
           </motion.div>
 
@@ -229,10 +231,12 @@ const Programacao = () => {
             </h2>
             <span>&nbsp;</span>
             <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+              <p className="text-muted-foreground leading-[1.8]">
               Sub 10: 09 e 10 anos juntos; <br/>
               Sub 12: 11 e 12 anos juntos; <br/>
               Sub 14: 13 e 14 anos juntos; <br/>
               Sub 18: 15, 16, 17 e 18 anos juntos.
+              </p>
             </h2>
           </motion.div>
 
