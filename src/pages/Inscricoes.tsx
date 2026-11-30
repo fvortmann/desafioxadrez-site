@@ -39,7 +39,7 @@ const Inscricoes = () => {
             transition={{ duration: 0.8, ease: EASE }}
           >
             <h2 className="font-serif text-3xl md:text-[2.5rem] text-foreground leading-[1.15] mb-8 md:mb-10">
-              As inscrições são através do "Google Forms" por meio do botão abaixo:
+              Inscrições pelo "Google Forms" ao clicar no botão abaixo:
             </h2>
 
             <Button asChild variant="outline" size="lg" className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto">
@@ -47,6 +47,7 @@ const Inscricoes = () => {
             </Button>
 
             <div className="mx-auto space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
+              <br/><br/>
               <p>*O botão acima trata de informações de dados do/a atleta, dados do responsável e envio de comprovante de pagamento da taxa de inscrição no torneio.</p>
               <p>Atenção: Você será direcionado para o site do Google Formulários.</p>
             </div>
@@ -70,7 +71,7 @@ const Inscricoes = () => {
             <div className="mx-auto max-w-3xl space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
               
               <Button asChild variant="outline" size="lg" className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto">
-                <Link to="/contato" target="_blank">Páginca de Contato<ArrowRight className="ml-3 w-4 h-4" /></Link>
+                <Link to="/contato" target="_self">Páginca de Contato<ArrowRight className="ml-3 w-4 h-4" /></Link>
               </Button>
               
             </div>
