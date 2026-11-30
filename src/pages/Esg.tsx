@@ -61,39 +61,6 @@ const Esg = () => {
       </section>
 
       {/* Acesso ao PDF */}
-      <section className="border-t border-border bg-background py-10 md:py-14">
-        <div className="container-narrow">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8, ease: EASE }}
-            className="mx-auto grid max-w-3xl items-center gap-6 text-center sm:grid-cols-[160px_minmax(0,1fr)] sm:gap-10 sm:text-left"
-          >
-            <img
-              alt="Documento PDF"
-              src="/imgs/pdf.png"
-              className="mx-auto h-32 w-32 object-contain sm:h-40 sm:w-40"
-            />
-            <div className="min-w-0">
-              <h2 className="font-serif text-3xl md:text-[2.5rem] leading-tight text-foreground">
-                Apresentação em PDF
-              </h2>
-              <p className="mt-3 text-lg md:text-xl leading-relaxed text-foreground/85">
-                Projeto social via lei de incentivo
-              </p>
-              <p className="mt-5 text-base text-muted-foreground break-words">
-                apresentacao.pdf
-              </p>
-              <p className="mt-1 text-sm text-muted-foreground">
-                Documento em breve.
-              </p>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-       {/* Acesso ao PDF 2 */}
       <section className="py-10 md:py-14 overflow-x-hidden">
         <div className="container-full">
           <motion.div
@@ -108,13 +75,15 @@ const Esg = () => {
             </p>
 
             <div className="flex justify-center">
-              <div className="flex items-center gap-5 rounded-2xl border border-border bg-card px-6 py-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:gap-7 md:px-9 md:py-7">
-                <a href="/apresentacao.pdf"><img alt="apresentacao.pdf" src="/imgs/pdf.png" className="h-28 w-auto shrink-0 md:h-36"/></a>
-                <div className="text-center">
-                  <p className="font-serif text-2xl md:text-4xl text-foreground leading-none">Apresentação em PDF</p>
-                  <p className="mt-2 text-sm md:text-base text-muted-foreground">Projeto social via lei de incentivo</p>
+              <a href="/apresentacao.pdf" target="_blank">
+                <div className="flex items-center gap-5 rounded-2xl border border-border bg-card px-6 py-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:gap-7 md:px-9 md:py-7">
+                  <img alt="apresentacao.pdf" src="/imgs/pdf.png" className="h-28 w-auto shrink-0 md:h-36"/>
+                  <div className="text-center">
+                    <p className="font-serif text-2xl md:text-4xl text-foreground leading-none">Apresentação em PDF</p>
+                    <p className="mt-2 text-sm md:text-base text-muted-foreground">Projeto social via lei de incentivo</p>
+                  </div>
                 </div>
-              </div>
+              </a>
             </div>
           </motion.div>
         </div>
