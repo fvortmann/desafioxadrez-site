@@ -91,17 +91,7 @@ const Programacao = () => {
       <section className="py-10 md:py-14 overflow-x-hidden bg-linen">
         <div className="container-full">
           <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="relative group mx-auto"
-            >              
-              <img src="/imgs/organizacao.png" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
-              <div className="absolute inset-0" />
-            </motion.div>
-
+            
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -121,6 +111,18 @@ const Programacao = () => {
                 Horário: 15h às 18h
               </h2>              
             </motion.div>
+            
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+              className="relative group mx-auto"
+            >              
+              <img src="/imgs/organizacao.png" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
+              <div className="absolute inset-0" />
+            </motion.div>
+
           </div>
         </div>
       </section>
