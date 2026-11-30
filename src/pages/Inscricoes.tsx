@@ -1,20 +1,12 @@
 import { useState } from "react";
 import { z } from "zod";
 import { Link } from "react-router-dom";
-import { Mail, Phone, Clock, MessageCircle, ArrowRight, ArrowDown, Instagram } from "lucide-react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { ArrowRight } from "lucide-react";
+import { motion } from "framer-motion";
 import { Layout } from "@/components/Layout";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
-
-const WHATSAPP_NUMBER = "5521999092345";
-const PHONE_DISPLAY = "+55 (21) 9.9909-2345";
-const EMAIL = "contato.vpe@hotmail.com";
-const HOURS = "Segunda – Sexta: 09:00 – 12:00 \nSábado: 09:00 – 17:00 \nDomingo: Fechado";
 
 const schema = z.object({
   nome: z.string().trim().min(1, "Informe seu nome").max(100),
@@ -23,53 +15,7 @@ const schema = z.object({
   mensagem: z.string().trim().min(1, "Escreva sua mensagem").max(2000),
 });
 
-/**
- * Comentário ...
- */
-
-const empty = { nome: "", email: "", telefone: "", mensagem: "" };
-
 const Inscricoes = () => {
-  const [form, setForm] = useState(empty);
-  const [sending, setSending] = useState(false);
-  const [waMsg, setWaMsg] = useState("");
-
-  const onSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    const parsed = schema.safeParse(form);
-    if (!parsed.success) {
-      toast.error(parsed.error.errors[0].message);
-      return;
-    }
-    setSending(true);
-    const d = parsed.data;
-    const { error } = await supabase.from("contato").insert({
-      nome: d.nome,
-      email: d.email || null,
-      telefone: d.telefone || null,
-      mensagem: d.mensagem,
-    });
-    setSending(false);
-    if (error) {
-      toast.error("Não foi possível enviar. Tente novamente.");
-      return;
-    }
-    toast.success("Mensagem enviada com sucesso!");
-    setForm(empty);
-  };
-
-  const set = (k: keyof typeof empty) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
-    setForm({ ...form, [k]: e.target.value });
-
-  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg.trim())}`;
-
-  const openWhatsApp = () => {
-    if (!waMsg.trim()) {
-      toast.error("Digite uma mensagem antes de enviar pelo WhatsApp.");
-      return;
-    }
-    window.open(waUrl, "_blank", "noopener,noreferrer");
-  };
 
   return (
     <Layout>
