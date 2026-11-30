@@ -47,7 +47,7 @@ const Inscricoes = () => {
             </Button>
 
             <div className="mx-auto space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
-              <br/><br/>
+              <br/>
               <p>*O botão acima trata de informações de dados do/a atleta, dados do responsável e envio de comprovante de pagamento da taxa de inscrição no torneio.</p>
               <p>Atenção: Você será direcionado para o site do Google Formulários.</p>
             </div>
