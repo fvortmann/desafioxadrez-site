@@ -189,9 +189,17 @@ const Programacao = () => {
               </motion.div>
           </div>
 
-          <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
-            Premiação: 18h30
-          </h2>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-20"
+          >
+            <h2 className="font-serif text-3xl md:text-4xl text-foreground">
+              Premiação: 18h30
+            </h2>
+          </motion.div>
           
 
 
@@ -199,7 +207,7 @@ const Programacao = () => {
       </section>
 
       {/* Detalhes */}      
-      <section className="py-12 md:py-18">
+      <section className="py-12 md:py-18 bg-linen">
         <div className="container-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -243,8 +251,8 @@ const Programacao = () => {
         </div>
       </section>
 
-      {/* Premiação */}
-      <section className="py-5 md:py-7 bg-linen">
+      {/* Medalhas */}
+      <section className="py-5 md:py-7">
         <div className="container-narrow text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
