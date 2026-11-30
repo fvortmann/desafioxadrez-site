@@ -138,7 +138,7 @@ const Programacao = () => {
             <h2 className="font-serif text-4xl md:text-5xl text-foreground">
               Horários das Partidas
             </h2>
-            <br/><br/>
+            <p>&nbsp;</p>
             <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
               ( 14h30 - Congresso Técnico )
             </h2>
