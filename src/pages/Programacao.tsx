@@ -64,7 +64,7 @@ const Programacao = () => {
               transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
               className="relative group mx-auto"
             >              
-              <img src="/imgs/organizacao.png" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
+              <img src="/imgs/premiacao.jpg" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
               <div className="absolute inset-0" />
             </motion.div>
 
@@ -87,7 +87,7 @@ const Programacao = () => {
         </div>
       </section>
 
-      {/* Categorias e Horários */}      
+      {/* Categorias */}      
       <section className="py-10 md:py-14 overflow-x-hidden bg-linen">
         <div className="container-full">
           <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
@@ -108,7 +108,6 @@ const Programacao = () => {
                 E - Sub 12 masc/fem <br/>
                 F - Sub 14 masc/fem <br/>
                 G - Sub 18 masc/fem <br/><br/>
-                Horário: 15h às 18h
               </h2>              
             </motion.div>
             
@@ -119,7 +118,7 @@ const Programacao = () => {
               transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
               className="relative group mx-auto"
             >              
-              <img src="/imgs/organizacao.png" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
+              <img src="/imgs/categoria.jpg" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
               <div className="absolute inset-0" />
             </motion.div>
 
