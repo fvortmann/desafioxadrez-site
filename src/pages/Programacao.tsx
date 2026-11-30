@@ -89,8 +89,8 @@ const Programacao = () => {
 
       {/* Categorias */}      
       <section className="py-10 md:py-14 overflow-x-hidden bg-linen">
-        <div className="container-full">
-          <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <div className="container-full text-center">
+          <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center text-center">
             
             <motion.div
               initial={{ opacity: 0, x: 30 }}
@@ -182,6 +182,70 @@ const Programacao = () => {
                 <p className="text-muted-foreground leading-[1.8]">15h30 <br/> 16h10 <br/> 16h50 <br/> 17h30 <br/> 18h00</p>
               </motion.div>
           </div>
+
+          <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+            Premiação: 18h30
+          </h2>
+          
+
+
+        </div>
+      </section>
+
+      {/* Detalhes */}      
+      <section className="py-12 md:py-18">
+        <div className="container-full">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-20"            
+          >
+            <h2 className="font-serif text-4xl md:text-5xl text-foreground">
+              Sub 06, 07 e 08:
+            </h2>
+            <span>&nbsp;</span>
+            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+              Jogam com suas respectivas idades.
+            </h2>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-20"
+          >
+            <h2 className="font-serif text-4xl md:text-5xl text-foreground">
+              Categorias de idades que jogam juntos no mesmo grupo:
+            </h2>
+            <span>&nbsp;</span>
+            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+              Sub 10: 09 e 10 anos juntos; <br/>
+              Sub 12: 11 e 12 anos juntos; <br/>
+              Sub 14: 13 e 14 anos juntos; <br/>
+              Sub 18: 15, 16, 17 e 18 anos juntos.
+            </h2>
+          </motion.div>
+
+        </div>
+      </section>
+
+      {/* Premiação */}
+      <section className="py-5 md:py-7 bg-linen">
+        <div className="container-narrow text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+          >
+            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">              
+              * As medalhas não são necessariamente de ouro, prata e bronze, mas tão somente representativas desses títulos. 
+            </h2>
+          </motion.div>
         </div>
       </section>
 
