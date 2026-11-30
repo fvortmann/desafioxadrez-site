@@ -102,7 +102,7 @@ export const Header = () => {
             </NavigationMenu>
 
             <Link
-              to="/fotos"
+              to="/#"
               className="inline-flex items-center gap-2 text-xs font-medium tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground transition-colors duration-300 link-underline"
             >
               <Camera className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -206,7 +206,7 @@ export const Header = () => {
                 </div>
                 <div className="pt-6 border-t border-border space-y-1">
                   {[
-                    { to: "/fotos", label: "FOTOS DE TORNEIOS", icon: Camera },
+                    { to: "/#", label: "FOTOS DE TORNEIOS", icon: Camera },
                     { to: "/esg", label: "ESG", icon: Leaf },
                     { to: "/contato", label: "CONTATO", icon: Mail },
                   ].map((link, i) => (

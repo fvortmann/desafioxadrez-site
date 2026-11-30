@@ -54,7 +54,7 @@ export const Footer = () => {
                   <Link to="/programacao" className="text-sm text-background/60 hover:text-background transition-colors duration-300">INFORMAÇÕES</Link>
                 </li>
                 <li>
-                  <Link to="/fotos" className="text-sm text-background/60 hover:text-background transition-colors duration-300">FOTOS DE TORNEIOS</Link>
+                  <Link to="/#" className="text-sm text-background/60 hover:text-background transition-colors duration-300">FOTOS DE TORNEIOS</Link>
                 </li>
                 <li>
                   <Link to="/esg" className="text-sm text-background/60 hover:text-background transition-colors duration-300">ESG</Link>

@@ -205,7 +205,7 @@ const Index = () => {
               <motion.a
                 key={index}
                 href="#"
-                target="_blank"
+                target="_self"
                 rel="noopener noreferrer"
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
