@@ -238,7 +238,7 @@ const Programacao = () => {
               Categorias de idades que jogam juntos no mesmo grupo:
             </h2>
             <span>&nbsp;</span>
-            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+            <h2 className="font-serif text-3xl md:text-4xl text-foreground">
               <p className="text-muted-foreground leading-[1.5]">
               Sub 10: 09 e 10 anos juntos; <br/>
               Sub 12: 11 e 12 anos juntos; <br/>
