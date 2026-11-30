@@ -43,8 +43,8 @@ const Programacao = () => {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
           >
-            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">
-              <p className="leading-[2.8]">
+            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-0">
+              <p className="leading-[1.8]">
               Data: 05/12 (Sábado) <br/>
               Horário: 15h às 18h <br/>
               Local: The British School - Botafogo <br/>
@@ -56,7 +56,7 @@ const Programacao = () => {
       </section>
 
       {/* Premiação */}      
-      <section className="py-10 md:py-14 overflow-x-hidden">
+      <section className="py-5 md:py-7 overflow-x-hidden">
         <div className="container-full">
           <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
             <motion.div
@@ -64,7 +64,7 @@ const Programacao = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="relative group mx-auto"
+              className="relative group"
             >              
               <img src="/imgs/premiacao.jpg" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
               <div className="absolute inset-0" />
@@ -79,7 +79,7 @@ const Programacao = () => {
             >
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Premiação</h2>              
               <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
-                <p className="text-muted-foreground leading-[1.8]">
+                <p className="text-muted-foreground leading-[1.5]">
                 1° Lugar: Medalha de ouro <br/>
                 2° Lugar: Medalha de prata <br/>
                 3° Lugar: Medalha de Bronze <br/>
@@ -92,7 +92,7 @@ const Programacao = () => {
       </section>
 
       {/* Categorias */}      
-      <section className="py-10 md:py-14 overflow-x-hidden bg-linen">
+      <section className="py-5 md:py-7 overflow-x-hidden bg-linen">
         <div className="container-full text-center">
           <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center text-center">
             
@@ -101,11 +101,11 @@ const Programacao = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.15, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="text-center md:text-left"
+              className="text-center"
             >
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Categorias</h2>              
               <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
-                <p className="text-muted-foreground leading-[1.8]">
+                <p className="text-muted-foreground leading-[1.5]">
                 A - Sub 06 masc/fem <br/> 
                 B - Sub 07 masc/fem <br/>
                 C - Sub 08 masc/fem <br/>
@@ -122,7 +122,7 @@ const Programacao = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="relative group mx-auto"
+              className="relative group"
             >              
               <img src="/imgs/categoria.jpg" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
               <div className="absolute inset-0" />
