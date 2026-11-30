@@ -88,7 +88,7 @@ const Programacao = () => {
       </section>
 
       {/* Categorias e Horários */}      
-      <section className="py-10 md:py-14 overflow-x-hidden">
+      <section className="py-10 md:py-14 overflow-x-hidden bg-linen">
         <div className="container-full">
           <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
             <motion.div
@@ -126,7 +126,7 @@ const Programacao = () => {
       </section>
 
       {/* Horários das Partidas */}
-      <section className="py-24 md:py-36 bg-linen">
+      <section className="py-12 md:py-18">
         <div className="container-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -144,47 +144,42 @@ const Programacao = () => {
             </h2>
           </motion.div>
 
-          <div className="grid md:grid-cols-3 gap-16 md:gap-12 lg:gap-20">
-            {[
-              {
-                title: "Partida",
-                number: "º",
-                description:
-                  "1° Rodada <br/> 2° Rodada <br/> 3° Rodada <br/> 4° Rodada <br/> 5° Rodada",
-              },
-              {
-                title: "Início",
-                number: "º",
-                description:
-                  "15h00 <br/> 15h40 <br/> 16h20 <br/> 17h00 <br/> 17h30",
-              },
-              {
-                title: "Fim",
-                number: "º",
-                description:
-                  "15h30 \n 16h10 \n 16h50 \n 17h30 \n 18h00",
-              },
-            ].map((value, i) => (
+          <div className="grid md:grid-cols-3 gap-16 md:gap-12 lg:gap-20">            
               <motion.div
-                key={value.title}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.7, delay: i * 0.15 }}
                 className="text-center"
               >
-                {/*<span className="text-[11px] font-semibold tracking-[0.3em] text-primary/50 mb-4 block">
-                  {value.number}
-                </span> */}
-                <h2 className="font-serif text-2xl text-foreground mb-5">
-                  {value.title}
-                </h2>
+                <h2 className="font-serif text-2xl text-foreground mb-5">Partida</h2>
                 <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
-                <p className="text-muted-foreground leading-[1.8]">
-                  {value.description.replace("\n","<br/>")}
-                </p>
+                <p className="text-muted-foreground leading-[1.8]">1° Rodada <br/> 2° Rodada <br/> 3° Rodada <br/> 4° Rodada <br/> 5° Rodada</p>
               </motion.div>
-            ))}
+
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.7, delay: i * 0.15 }}
+                className="text-center"
+              >
+                <h2 className="font-serif text-2xl text-foreground mb-5">Início</h2>
+                <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
+                <p className="text-muted-foreground leading-[1.8]">15h00 <br/> 15h40 <br/> 16h20 <br/> 17h00 <br/> 17h30</p>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.7, delay: i * 0.15 }}
+                className="text-center"
+              >
+                <h2 className="font-serif text-2xl text-foreground mb-5">Fim</h2>
+                <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
+                <p className="text-muted-foreground leading-[1.8]">15h30 <br/> 16h10 <br/> 16h50 <br/> 17h30 <br/> 18h00</p>
+              </motion.div>
           </div>
         </div>
       </section>
