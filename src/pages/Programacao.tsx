@@ -43,11 +43,13 @@ const Programacao = () => {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
           >
-            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">              
+            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">
+              <p className="leading-[2.8]">
               Data: 05/12 (Sábado) <br/>
               Horário: 15h às 18h <br/>
               Local: The British School - Botafogo <br/>
               Rua Real Grandeza, 99 - Botafogo, Rio de Janeiro - RJ <br/>
+              </p>
             </h2>
           </motion.div>
         </div>
@@ -77,10 +79,12 @@ const Programacao = () => {
             >
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Premiação</h2>              
               <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+                <p className="text-muted-foreground leading-[1.8]">
                 1° Lugar: Medalha de ouro <br/>
                 2° Lugar: Medalha de prata <br/>
                 3° Lugar: Medalha de Bronze <br/>
                 4° Lugar em diante - Medalha de participação.
+                </p>
               </h2>              
             </motion.div>
           </div>
@@ -101,13 +105,15 @@ const Programacao = () => {
             >
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Categorias</h2>              
               <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+                <p className="text-muted-foreground leading-[1.8]">
                 A - Sub 06 masc/fem <br/> 
                 B - Sub 07 masc/fem <br/>
                 C - Sub 08 masc/fem <br/>
                 D - Sub 10 masc/fem <br/>
                 E - Sub 12 masc/fem <br/>
                 F - Sub 14 masc/fem <br/>
-                G - Sub 18 masc/fem <br/><br/>
+                G - Sub 18 masc/fem <br/>
+                </p>
               </h2>              
             </motion.div>
             
