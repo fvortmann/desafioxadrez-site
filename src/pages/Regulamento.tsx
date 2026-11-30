@@ -100,8 +100,12 @@ const Regulamento = () => {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
           >
-            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">
-              Por gentileza, use um dos 3 métodos de contato abaixo: Formulário, WhatsApp ou Outras Formas.
+            <h2 className="font-serif text-2xl md:text-3xl lg:text-4xl text-foreground text-muted-foreground leading-[1.5] mb-2">
+              REGULAMENTO
+              <br/><br/>
+              I - DISPOSIÇÕES GERAIS
+              Válidas as Leis internacionais do Xadrez (FIDE) e o disposto neste REGULAMENTO
+              <br/><br/>
             </h2>
             <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-2">
                             
