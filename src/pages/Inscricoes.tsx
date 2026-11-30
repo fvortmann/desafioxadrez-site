@@ -5,15 +5,9 @@ import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Layout } from "@/components/Layout";
 import { Button } from "@/components/ui/button";
-import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 
-const schema = z.object({
-  nome: z.string().trim().min(1, "Informe seu nome").max(100),
-  email: z.union([z.literal(""), z.string().trim().email("E-mail inválido").max(255)]),
-  telefone: z.string().trim().max(30),
-  mensagem: z.string().trim().min(1, "Escreva sua mensagem").max(2000),
-});
+const EASE = [0.25, 0.46, 0.45, 0.94] as const;
 
 const Inscricoes = () => {
 
@@ -31,7 +25,7 @@ const Inscricoes = () => {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+            transition={{ duration: 0.7, ease: EASE as const }}
           >            
             <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">Inscrições</h1>            
           </motion.div>
