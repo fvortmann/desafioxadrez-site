@@ -103,7 +103,7 @@ const Regulamento = () => {
             <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-2">                            
 REGULAMENTO
 <br/><br/>
-I - DISPOSIÇÕES GERAIS
+I - DISPOSIÇÕES GERAIS<br/>
 Válidas as Leis internacionais do Xadrez (FIDE) e o disposto neste REGULAMENTO
 <br/><br/>
 II - DOS OBJETIVOS<br/>
@@ -125,7 +125,7 @@ Eventualmente, algumas categorias poderão ter 1 rodada a mais para fins de dese
 <br/><br/>
 VI - DAS RODADAS
 <br/><br/>
-Categorias: A - Sub 06 / B - Sub 07  / C - Sub 08
+<b>Categorias: A - Sub 06 / B - Sub 07  / C - Sub 08</b>
 <br/><br/>
 De 14h30 às 17h30<br/>
 14h30 - Congresso técnico<br/>
@@ -134,7 +134,7 @@ De 14h30 às 17h30<br/>
 16h20 - Rodada 3<br/>
 17h30 - Premiação
 <br/><br/>
-Categorias: D - Sub 10 / E - Sub 12  / F - Sub 14 / G - Sub 18
+<b>Categorias: D - Sub 10 / E - Sub 12  / F - Sub 14 / G - Sub 18</b>
 <br/><br/>
 De 14h30 às 18h30<br/>
 14h30 - Congresso técnico<br/>
