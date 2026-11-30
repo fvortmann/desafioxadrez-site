@@ -100,7 +100,7 @@ const Regulamento = () => {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
           >
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-2">                            
+            <p className="text-muted-foreground leading-relaxed mx-auto mb-2">                            
 REGULAMENTO
 <br/><br/>
 I - DISPOSIÇÕES GERAIS<br/>
@@ -178,7 +178,7 @@ Siga os passos 1 e 2 para realizar a inscrição no Torneio:
 <br/><br/>
 Passo 1:
 <br/><br/>
-Preencher formulário de inscrição na página de "Inscrições"<br/>
+Preencher formulário de inscrição na página de "<a href="/inscricoes">Inscrições</a>"<br/>
 (Dados do atleta e do Responsável).
 <br/><br/>
 Passo 2:
