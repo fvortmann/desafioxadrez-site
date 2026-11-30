@@ -174,7 +174,7 @@ const Programacao = () => {
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: 45 }}
+                transition={{ duration: 0.7, delay: 0.45 }}
                 className="text-center"
               >
                 <h2 className="font-serif text-2xl text-foreground mb-5">Fim</h2>
