@@ -93,7 +93,7 @@ const Regulamento = () => {
 
       {/* Text Section */}
       <section className="py-5 md:py-7 bg-linen">
-        <div className="container-narrow text-center">
+        <div className="container-narrow text-left">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -103,27 +103,23 @@ const Regulamento = () => {
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">
               Por gentileza, use um dos 3 métodos de contato abaixo: Formulário, WhatsApp ou Outras Formas.
             </h2>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">
-              
-              
+            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-2">
+                            
 REGULAMENTO
-
+<br/><br/>
 I - DISPOSIÇÕES GERAIS
 Válidas as Leis internacionais do Xadrez (FIDE) e o disposto neste REGULAMENTO
-
+<br/><br/>
 II - DOS OBJETIVOS
 Divulgar o Jogo de Xadrez e Promover a interação entre os enxadristas das Escolas, bem como instigar o aprendizado de habilidades cognitivas
 e competências socioemocionais.
-
-
+<br/><br/>
 III - DATA E LOCAL
-
-
+<br/><br/>
 Dia 05 de dezembro (Sábado), Horário: 14h30 às 18h30.
 Local: Local: The British School - Unidade: Botafogo
 Rua Real Grandeza, 99 - Botafogo, Rio de Janeiro - RJ
-
- 
+<br/><br/> 
 IV - DOS PARTICIPANTES
 Aberto todos os alunos que tenham interesse em participar.
 
