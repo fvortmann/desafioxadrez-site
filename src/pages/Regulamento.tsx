@@ -75,7 +75,6 @@ const Regulamento = () => {
     <Layout>
 
       {/* Section Topo */}
-      {/* section className="relative h-[clamp(16rem,32vh,22rem)] md:h-[clamp(20rem,42vh,28rem)] overflow-hidden" */}
       <section className="relative h-[20vh] md:h-[28vh] overflow-hidden">
         <div className="absolute inset-0">
           <img src="/imgs/contato.jpg" className="w-full h-full object-cover transition-opacity duration-700"/>
@@ -87,7 +86,7 @@ const Regulamento = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] as const }}
           >            
-            <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">Contato</h1>            
+            <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">Regulamento</h1>
           </motion.div>
         </div>
       </section>
@@ -105,66 +104,150 @@ const Regulamento = () => {
               Por gentileza, use um dos 3 métodos de contato abaixo: Formulário, WhatsApp ou Outras Formas.
             </h2>
             <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">
-              Assim que recebermos sua mensagem, entraremos em contato com você logo que possível.
+              
+              
+REGULAMENTO
+
+I - DISPOSIÇÕES GERAIS
+Válidas as Leis internacionais do Xadrez (FIDE) e o disposto neste REGULAMENTO
+
+II - DOS OBJETIVOS
+Divulgar o Jogo de Xadrez e Promover a interação entre os enxadristas das Escolas, bem como instigar o aprendizado de habilidades cognitivas
+e competências socioemocionais.
+
+
+III - DATA E LOCAL
+
+
+Dia 05 de dezembro (Sábado), Horário: 14h30 às 18h30.
+Local: Local: The British School - Unidade: Botafogo
+Rua Real Grandeza, 99 - Botafogo, Rio de Janeiro - RJ
+
+ 
+IV - DOS PARTICIPANTES
+Aberto todos os alunos que tenham interesse em participar.
+
+V - DA COMPETIÇÃO
+Disputa de 3 à 5 rodadas, 15 minutos para cada jogador/a (Tempo máximo de 30 minutos por partida).
+Eventualmente, algumas categorias poderão ter 1 rodada a mais para fins de desempate.
+
+VI - DAS RODADAS
+ 
+
+Categorias: A - Sub 06 / B - Sub 07  / C - Sub 08
+
+De 14h30 às 17h30
+14h30 - Congresso técnico
+15h00 - Rodada 1
+15h40 - Rodada 2
+16h20 - Rodada 3
+17h30 - Premiação
+ 
+
+Categorias: D - Sub 10 / E - Sub 12  / F - Sub 14 / G - Sub 18
+ 
+De 14h30 às 18h30
+14h30 - Congresso técnico
+15h00 - Rodada 1
+15h40 - Rodada 2
+16h20 - Rodada 3
+17h00 - Rodada 4
+17h30 - Rodada 5
+18h30 - Premiação
+
+
+VII - DOS DESEMPATES
+Confronto Direto
+Buchholz (corte do pior resultado)
+Buchholz totais
+Sonneborn-Berger
+Número de Vitórias e
+Eventualmente, algumas turmas poderão ter 1 rodada a mais para fins de desempate.
+
+VIII - DOS ATRASOS, TOLERÂNCIA E ABANDONO DA COMPETIÇÃO
+A tolerância para atrasos ao participante é de até 05 minutos após o início da respectiva rodada.
+
+Será permitido ao participante cuja inscrição for confirmada, Bye ausente na 1º rodada.
+O competidor que se ausentar de uma rodada sem informar à arbitragem e organização não será emparceirado nas rodadas seguintes.
+O abandono da competição é permitido, desde que informado à arbitragem e organização.
+
+IX - DA PREMIAÇÃO DE CADA CATEGORIA
+1° Lugar: Medalha de ouro
+
+2° Lugar: Medalha de prata
+
+3° Lugar: Medalha de Bronze
+
+4° Lugar em diante - Medalha de participação.
+
+* As medalhas não são necessariamente de ouro, prata e bronze, mas tão somente representativas desses títulos. 
+
+
+X - DOS RECURSOS E CASOS OMISSOS
+Os casos omissos neste regulamento serão decididos pelo árbitro principal.
+A interposição de recurso deve ser feita antes do início da rodada subsequente, prescrevendo após o início da próxima rodada.
+
+XI - DA INSCRIÇÂO
+
+*Atenção: VAGAS LIMITADAS!
+ 
+
+Siga os passos 1 e 2 para realizar a inscrição no Torneio:
+ 
+
+Passo 1:
+
+​
+
+Preencher formulário de inscrição na página de "Inscrições" 
+(Dados do atleta e do Responsável).
+
+Passo 2:
+
+Depositar o valor de inscrição: R$ 150,00 (cento e cinquenta reais)
+
+É necessário fazer o pagamento via PIX ou Depósito na conta abaixo:
+
+
+PIX CNPJ: 44.991.869/0001-10
+Favorecido: WAGNER VORTMANN - NU Bank (Nu Pagamentos S.A.)
+ 
+
+Depósito ou Transferência:
+Conta PJ - Banco: NU PAGAMENTOS S.A (0260)
+Agência: 0001 - Conta: 270580930-9 - *Conta de pagamentos.
+Favorecido: WAGNER VORTMANN - NU Bank (Nu Pagamentos S.A.)
+
+Caso o responsável prefira boleto bancário para pagamento, solicitar via e-mail de contato.
+
+Para emissão de Nota Fiscal, favor enviar solicitação no e-mail de contato.
+
+contato.vpe@hotmail.com
+
+​
+ 
+
+​​XII - INFORMAÇÕES OU DÚVIDAS
+
+Prof. Wagner Vortmann. Telefone: (21)9.9909-2345 / E-mail: contato.vpe@hotmail.com
+
+​
+
+A inscrição será efetivada após o envio dos dados que consta na página de inscrição e comprovante de pagamento. 
+
+​
+
+Os participantes, por meio de seus representantes legais, autorizam a utilização de seu nome, imagem e som de voz para divulgação do Desafio.
+
+Ressalta-se que o representante legal de cada jogador/a poderá solicitar, em respeito ao direito de imagem do aluno/a, a não divulgação de fotos, vídeos e áudios do/a competidor/a. Para tanto, basta que o representante do aluno/a comunique a organização do evento.
+
+
+
             </p>
           </motion.div>
         </div>
       </section>
-
-      {/* class 'bg-linen' na tag section para ficar fundo beje */}
-      <section className="container-full py-8 md:py-12">        
-        <div className="grid gap-10 lg:grid-cols-3">          
-          <form onSubmit={onSubmit} className="space-y-4" noValidate>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Formulário:
-            </p>
-            <div className="space-y-2">
-              <Label htmlFor="nome">Nome *</Label>
-              <Input id="nome" required maxLength={100} value={form.nome} onChange={set("nome")} />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="email">E-mail</Label>
-              <Input id="email" type="email" maxLength={255} value={form.email} onChange={set("email")} />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="telefone">Telefone</Label>
-              <Input id="telefone" type="tel" maxLength={30} value={form.telefone} onChange={set("telefone")} />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="mensagem">Mensagem *</Label>
-              <Textarea id="mensagem" required rows={5} maxLength={2000} value={form.mensagem} onChange={set("mensagem")} />
-            </div>
-            <Button type="submit" disabled={sending} size="lg">
-              {sending ? "Enviando..." : "Enviar via Form"}
-            </Button>
-          </form>
-
-          <div className="flex flex-col items-center justify-start gap-0 text-center">
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mr-auto text-left mb-8"><span>●</span> WhatsApp:</p>
-            <img src="/imgs/WP.svg"  width="40%" height="40%" className="object-cover transition-opacity duration-700"/>
-            <br/>
-            <Label className="w-full mr-auto text-left" htmlFor="mensagemWA">Mensagem *</Label>            
-            <Textarea id="mensagemWA" rows={4} maxLength={2000} value={waMsg} onChange={(e) => setWaMsg(e.target.value)} placeholder="Escreva a mensagem que será enviada." />
-            <br/>
-            <Button type="button" size="lg" onClick={openWhatsApp}>Enviar via WhatsApp</Button>
-          </div>
-
-          <ul className="space-y-6">                        
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8"><span>●</span> Outras Formas:</p>
-            <li className="flex items-start gap-4">
-              <Mail className="h-6 w-6 text-primary shrink-0" />
-              <div><p className="font-semibold">E-mail</p><p className="text-muted-foreground">{EMAIL}</p></div>
-            </li>
-            <li className="flex items-start gap-4">
-              <Phone className="h-6 w-6 text-primary shrink-0" />
-              <div><p className="font-semibold">Telefone</p><p className="text-muted-foreground">{PHONE_DISPLAY}</p></div>
-            </li>
-            <li className="flex items-start gap-4">
-              <Clock className="h-6 w-6 text-primary shrink-0" />
-              <div><p className="font-semibold">Horário de atendimento</p><p className="text-muted-foreground whitespace-pre-line">{HOURS}</p></div>
-            </li>
-          </ul>
-        </div>
-      </section>
+     
     </Layout>
   );
 };
