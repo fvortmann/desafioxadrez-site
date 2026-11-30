@@ -133,14 +133,14 @@ const Programacao = () => {
       </section>
 
       {/* Horários das Partidas */}
-      <section className="py-12 md:py-18">
+      <section className="py-6 md:py-9">
         <div className="container-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-20"
+            className="text-center mb-5"
           >
             <h2 className="font-serif text-4xl md:text-5xl text-foreground">
               Horários das Partidas
@@ -194,10 +194,10 @@ const Programacao = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-20"
+            className="text-center mb-5"
           >
             <h2 className="font-serif text-3xl md:text-4xl text-foreground">
-              Premiação: 18h30
+              <br/>Premiação: 18h30
             </h2>
           </motion.div>
           
@@ -207,21 +207,21 @@ const Programacao = () => {
       </section>
 
       {/* Detalhes */}      
-      <section className="py-12 md:py-18 bg-linen">
+      <section className="py-6 md:py-9 bg-linen">
         <div className="container-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-20"            
+            className="text-center"            
           >
             <h2 className="font-serif text-4xl md:text-5xl text-foreground">
               Sub 06, 07 e 08:
             </h2>
             <span>&nbsp;</span>
             <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
-              <p className="text-muted-foreground leading-[1.8]">
+              <p className="text-muted-foreground leading-[1.5]">
               Jogam com suas respectivas idades.
               </p>
             </h2>
@@ -232,14 +232,14 @@ const Programacao = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-20"
+            className="text-center"
           >
             <h2 className="font-serif text-4xl md:text-5xl text-foreground">
               Categorias de idades que jogam juntos no mesmo grupo:
             </h2>
             <span>&nbsp;</span>
             <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
-              <p className="text-muted-foreground leading-[1.8]">
+              <p className="text-muted-foreground leading-[1.5]">
               Sub 10: 09 e 10 anos juntos; <br/>
               Sub 12: 11 e 12 anos juntos; <br/>
               Sub 14: 13 e 14 anos juntos; <br/>
