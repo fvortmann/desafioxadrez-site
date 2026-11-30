@@ -7,6 +7,9 @@ import { ScrollToTop } from "./components/ScrollToTop";
 import Index from "./pages/Index";
 import Products from "./pages/Products";
 import ProductDetail from "./pages/ProductDetail";
+import Programacao from "./pages/Programacao";
+import Regulamento from "./pages/Regulamento";
+import Inscricoes from "./pages/Inscricoes";
 import Esg from "./pages/Esg";
 import About from "./pages/About";
 import Cart from "./pages/Cart";
@@ -28,6 +31,9 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/products" element={<Products />} />
           <Route path="/product/:slug" element={<ProductDetail />} />
+          <Route path="/programacao" element={<Programacao />} />
+          <Route path="/regulamento" element={<Regulamento />} />
+          <Route path="/inscricoes" element={<Inscricoes />} />
           <Route path="/fotos" element={<About />} />
           <Route path="/esg" element={<Esg />} />
           <Route path="/contato" element={<Contato />} />

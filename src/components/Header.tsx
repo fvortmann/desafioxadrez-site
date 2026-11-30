@@ -73,7 +73,7 @@ export const Header = () => {
                       
                         <li>
                           <NavigationMenuLink asChild>
-                            <Link to="/products?collection=" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
+                            <Link to="/programacao" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
                               <div className="text-sm font-medium leading-none">Programação</div>
                             </Link>
                           </NavigationMenuLink>
@@ -81,7 +81,7 @@ export const Header = () => {
 
                         <li>
                           <NavigationMenuLink asChild>
-                            <Link to="/products?collection=" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
+                            <Link to="/regulamento" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
                               <div className="text-sm font-medium leading-none">Regulamento</div>
                             </Link>
                           </NavigationMenuLink>
@@ -89,7 +89,7 @@ export const Header = () => {
 
                         <li>
                           <NavigationMenuLink asChild>
-                            <Link to="/products?collection=" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
+                            <Link to="/inscricoes" className={cn("block select-none space-y-1 rounded-sm p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground")}>
                               <div className="text-sm font-medium leading-none">Inscrições</div>
                             </Link>
                           </NavigationMenuLink>
@@ -184,9 +184,9 @@ export const Header = () => {
                     INFORMAÇÕES
                   </p>
                   {[
-                    { to: "/product", label: "PROGRAMAÇÃO"},
-                    { to: "/product", label: "REGULAMENTO"},
-                    { to: "/product", label: "INSCRIÇÕES"},
+                    { to: "/programacao", label: "PROGRAMAÇÃO"},
+                    { to: "/regulamento", label: "REGULAMENTO"},
+                    { to: "/inscricoes", label: "INSCRIÇÕES"},
                   ].map((link, i) => (
                     <motion.div
                       key={link.label}
