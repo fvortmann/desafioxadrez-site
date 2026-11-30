@@ -138,6 +138,7 @@ const Programacao = () => {
             <h2 className="font-serif text-4xl md:text-5xl text-foreground">
               Horários das Partidas
             </h2>
+            <br/><br/>
             <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
               ( 14h30 - Congresso Técnico )
             </h2>
@@ -161,7 +162,7 @@ const Programacao = () => {
                 title: "Fim",
                 number: "º",
                 description:
-                  "15h30 <br/> 16h10 <br/> 16h50 <br/> 17h30 <br/> 18h00",
+                  "15h30 \n 16h10 \n 16h50 \n 17h30 \n 18h00",
               },
             ].map((value, i) => (
               <motion.div
@@ -180,7 +181,7 @@ const Programacao = () => {
                 </h2>
                 <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
                 <p className="text-muted-foreground leading-[1.8]">
-                  {value.description}
+                  {value.description.replace("\n","<br/>")}
                 </p>
               </motion.div>
             ))}
