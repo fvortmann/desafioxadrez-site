@@ -104,7 +104,7 @@ const Contato = () => {
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">
               Por gentileza, use um dos 3 métodos de contato abaixo: Formulário, WhatsApp ou Outras Formas.
             </h2>
-            <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-8">
+            <p className="text-muted-foreground leading-relaxed mx-auto mb-8">
               Assim que recebermos sua mensagem, entraremos em contato com você logo que possível.
             </p>
           </motion.div>
