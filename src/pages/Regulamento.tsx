@@ -117,7 +117,7 @@ Local: Local: The British School - Unidade: Botafogo<br/>
 Rua Real Grandeza, 99 - Botafogo, Rio de Janeiro - RJ
 <br/><br/> 
 IV - DOS PARTICIPANTES<br/>
-Aberto todos os alunos que tenham interesse em participar.
+Aberto para todos os alunos que tenham interesse em participar.
 <br/><br/>
 V - DA COMPETIÇÃO<br/>
 Disputa de 3 à 5 rodadas, 15 minutos para cada jogador/a (Tempo máximo de 30 minutos por partida).<br/>
@@ -206,7 +206,7 @@ A inscrição será efetivada após o envio dos dados que consta na página de i
 <br/><br/>
 Os participantes, por meio de seus representantes legais, autorizam a utilização de seu nome, imagem e som de voz para divulgação do Desafio.
 <br/><br/>
-Ressalta-se que o representante legal de cada jogador/a poderá solicitar, em respeito ao direito de imagem do aluno/a, a não divulgação de fotos, vídeos e áudios do/a competidor/a. Para tanto, basta que o representante do aluno/a comunique a organização do evento.
+Ressalta-se que o representante legal de cada jogador/a poderá solicitar, em respeito ao direito de imagem do aluno/a, a não divulgação de fotos, vídeos e áudios do/a competidor/a. Para tanto, basta que o representante do aluno/a comunique a organização do evento, via e-mail.
             </p>
           </motion.div>
         </div>
