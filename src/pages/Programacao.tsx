@@ -93,6 +93,105 @@ const Programacao = () => {
         </div>
       </section>
 
+      {/* Categorias e Horários */}      
+      <section className="py-10 md:py-14 overflow-x-hidden">
+        <div className="container-full">
+          <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+              className="relative group mx-auto"
+            >              
+              <img src="/imgs/organizacao.png" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
+              <div className="absolute inset-0" />
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, delay: 0.15, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+              className="text-center md:text-left"
+            >
+              <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Categorias</h2>              
+              <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
+                A - Sub 06 masc/fem <br/> 
+                B - Sub 07 masc/fem <br/>
+                C - Sub 08 masc/fem <br/>
+                D - Sub 10 masc/fem <br/>
+                E - Sub 12 masc/fem <br/>
+                F - Sub 14 masc/fem <br/>
+                G - Sub 18 masc/fem <br/><br/>
+                Horário: 15h às 18h
+              </h2>              
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Horários das Partidas */}
+      <section className="py-24 md:py-36 bg-linen">
+        <div className="container-full">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-20"
+          >
+            <h2 className="font-serif text-4xl md:text-5xl text-foreground">
+              Horários das Partidas <br/>
+              14h30 - Congresso Técnico
+            </h2>
+          </motion.div>
+
+          <div className="grid md:grid-cols-3 gap-16 md:gap-12 lg:gap-20">
+            {[
+              {
+                title: "Partida",
+                number: "º",
+                description:
+                  "1° Rodada \n 2° Rodada \n 3° Rodada \n 4° Rodada \n 5° Rodada",
+              },
+              {
+                title: "Início",
+                number: "º",
+                description:
+                  "15h00 \n 15h40 \n 16h20 \n 17h00 \n 17h30",
+              },
+              {
+                title: "Fim",
+                number: "º",
+                description:
+                  "15h30 \n 16h10 \n 16h50 \n 17h30 \n 18h00",
+              },
+            ].map((value, i) => (
+              <motion.div
+                key={value.title}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.7, delay: i * 0.15 }}
+                className="text-center"
+              >
+                <span className="text-[11px] font-semibold tracking-[0.3em] text-primary/50 mb-4 block">
+                  {value.number}
+                </span>
+                <h3 className="font-serif text-2xl text-foreground mb-5">
+                  {value.title}
+                </h3>
+                <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
+                <p className="text-muted-foreground leading-[1.8]">
+                  {value.description}
+                </p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* class 'bg-linen' na tag section para ficar fundo beje */}
     </Layout>
   );
