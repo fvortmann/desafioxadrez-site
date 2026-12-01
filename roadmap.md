@@ -1,2 +1,8 @@
 - [x] Adicionar ESG e CONTATO aos menus do computador e do celular.
 - [x] Página CONTATO com formulário, WhatsApp e dados.
+- [x] Reduzir espaços vazios e alternar os fundos das seções finais da página inicial.
+- [x] Criar ritmo visual em zigue-zague entre Apoio e Organização.
+- [x] Tornar a ação dos cards visível em telas de toque e reduzir sua altura no celular.
+- [x] Permitir ampliar as fotos dos torneios e remover ações vazias de Apoio e Organização.
+- [x] Revisar textos e links sem destino do rodapé.
+- [x] Verificar computador, tablet e celular, incluindo navegação e ausência de rolagem lateral.

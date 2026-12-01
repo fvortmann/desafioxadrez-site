@@ -1,21 +1,23 @@
 import { Link } from "react-router-dom";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, ArrowDown, Instagram } from "lucide-react";
-import { useRef } from "react";
+import { ArrowRight, ArrowDown, Crown, Instagram, Star } from "lucide-react";
+import { useRef, useState } from "react";
 import { Layout } from "@/components/Layout";
-import { ProductCard } from "@/components/ProductCard";
 import { CollectionCard } from "@/components/CollectionCard";
-import { collections, getNewProducts, products } from "@/data/products";
+import { collections } from "@/data/products";
 import { Button } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogTitle,
+} from "@/components/ui/dialog";
 import heroPhoto from "@/assets/torneio_xadrez_criancas_2.jpg";
-import tournamentBadge from "@/assets/logo_torneio_tbs.webp";
 
 const Index = () => {
-  const newProducts = getNewProducts();
-  const latestProducts = products.slice(0, 4);
   const displayedCollections = collections.slice(0, 6);
-  const featuredCollection = collections[0]; // Lighting
   const heroRef = useRef<HTMLDivElement>(null);
+  const [selectedImage, setSelectedImage] = useState<number | null>(null);
   const { scrollYProgress } = useScroll({
     target: heroRef,
     offset: ["start start", "end start"],
@@ -23,7 +25,6 @@ const Index = () => {
   const heroImageY = useTransform(scrollYProgress, [0, 1], ["0%", "20%"]);
   const heroOpacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
 
-  // Instagram placeholder images
   const instagramImages = [
     "/imgs/T1_W400.jpg",
     "/imgs/T2_W400.jpg",
@@ -52,46 +53,46 @@ const Index = () => {
           style={{ opacity: heroOpacity }}
         >
           <div className="tournament-layout relative">
-          <div className="tournament-badge lg:order-2">
-            <motion.img
-              src="/imgs/selo.png"
-              alt="Selo Chess Competition do torneio na The British School"
-              initial={{ opacity: 0, scale: 0.92 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 1, delay: 0.5, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="w-full h-auto"
-            />
-          </div>
-          <motion.div
-            initial={{ opacity: 0, y: 50 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.3, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-            className="tournament-text relative min-w-0 text-center lg:order-1"
-          >
-            <h1 className="tournament-title font-serif font-bold whitespace-nowrap text-primary-foreground">
-              Desafio de Xadrez
-            </h1>
-            <p className="tournament-details text-primary-foreground/90 max-w-xl mx-auto whitespace-pre-line">
-              <strong>{"​Categorias: 6 à 17 anos"}</strong>
-              {"\n(Separadas por idades)\n\n"}
-              <strong>05 de dezembro (Sábado)</strong>
-              {"\n15h às 18h00\n\n"}
-              <strong>The British School - Botafogo</strong>
-              {"\nRua Real Grandeza, 99 - Botafogo\nRio de Janeiro - RJ."}
-            </p>
-            <div className="flex flex-col items-center sm:flex-row sm:justify-center gap-4">
-              <Button
-                asChild
-                size="lg"
-                className="rounded-none px-10 py-6 text-base tracking-[0.15em] uppercase btn-premium"
-              >
-                <Link to="/inscricoes">
-                  INSCRIÇÕES
-                  <ArrowRight className="ml-3 w-4 h-4" />
-                </Link>
-              </Button>
+            <div className="tournament-badge lg:order-2">
+              <motion.img
+                src="/imgs/selo.png"
+                alt="Selo Chess Competition do torneio na The British School"
+                initial={{ opacity: 0, scale: 0.92 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 1, delay: 0.5, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+                className="w-full h-auto"
+              />
             </div>
-          </motion.div>
+            <motion.div
+              initial={{ opacity: 0, y: 50 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1, delay: 0.3, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+              className="tournament-text relative min-w-0 text-center lg:order-1"
+            >
+              <h1 className="tournament-title font-serif font-bold whitespace-nowrap text-primary-foreground">
+                Desafio de Xadrez
+              </h1>
+              <p className="tournament-details text-primary-foreground/90 max-w-xl mx-auto whitespace-pre-line">
+                <strong>{"​Categorias: 6 à 17 anos"}</strong>
+                {"\n(Separadas por idades)\n\n"}
+                <strong>05 de dezembro (Sábado)</strong>
+                {"\n15h às 18h00\n\n"}
+                <strong>The British School - Botafogo</strong>
+                {"\nRua Real Grandeza, 99 - Botafogo\nRio de Janeiro - RJ."}
+              </p>
+              <div className="flex flex-col items-center sm:flex-row sm:justify-center gap-4">
+                <Button
+                  asChild
+                  size="lg"
+                  className="rounded-none px-10 py-6 text-base tracking-[0.15em] uppercase btn-premium"
+                >
+                  <Link to="/inscricoes">
+                    INSCRIÇÕES
+                    <ArrowRight className="ml-3 w-4 h-4" />
+                  </Link>
+                </Button>
+              </div>
+            </motion.div>
           </div>
 
           {/* Scroll indicator */}
@@ -112,40 +113,24 @@ const Index = () => {
         </motion.div>
       </section>
 
-      {/* Programacao, Regulamento e Inscricao - Grid */}
+      {/* Programação, Regulamento e Inscrições */}
       <section className="py-10 md:py-14">
         <div className="container-full">
-          {/* Asymmetric grid layout */}
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6">                      
-
-            {/* Second row: 3 items */}
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6">
             <div className="md:col-span-4">
-              <CollectionCard
-                collection={displayedCollections[2]}
-                index={2}
-                variant="square"
-              />
+              <CollectionCard collection={displayedCollections[2]} index={2} variant="square" />
             </div>
             <div className="md:col-span-4">
-              <CollectionCard
-                collection={displayedCollections[3]}
-                index={3}
-                variant="square"
-              />
+              <CollectionCard collection={displayedCollections[3]} index={3} variant="square" />
             </div>
             <div className="md:col-span-4">
-              <CollectionCard
-                collection={displayedCollections[4]}
-                index={4}
-                variant="square"
-              />
+              <CollectionCard collection={displayedCollections[4]} index={4} variant="square" />
             </div>
-
           </div>
         </div>
       </section>
 
-      {/* Desafio Section */}
+      {/* Desafios */}
       <section className="py-10 md:py-14 bg-linen">
         <div className="container-narrow text-center">
           <motion.div
@@ -178,15 +163,15 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Torneios Passados Section */}
-      <section className="py-10 md:py-14">
+      {/* Torneios Passados */}
+      <section className="py-8 md:py-10">
         <div className="container-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-8"
+            className="text-center mb-6"
           >
             <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-primary mb-3">
               Veja nossos torneios passados.
@@ -199,36 +184,50 @@ const Index = () => {
             </p>
           </motion.div>
 
-          {/* Instagram Grid */}
           <div className="grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-4">
             {instagramImages.map((image, index) => (
-              <motion.a
-                key={index}
-                href="#"
-                target="_self"
-                rel="noopener noreferrer"
+              <motion.button
+                key={image}
+                type="button"
+                onClick={() => setSelectedImage(index)}
+                aria-label={`Ampliar foto do torneio ${index + 1}`}
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="relative aspect-square overflow-hidden group cursor-pointer"
+                className="relative aspect-square overflow-hidden group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               >
                 <img
                   src={image}
-                  alt="Instagram post"
+                  alt={`Registro de torneio anterior ${index + 1}`}
+                  loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/40 transition-colors duration-300 flex items-center justify-center">
-                  <Instagram className="w-6 h-6 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/40 group-focus-visible:bg-charcoal/40 transition-colors duration-300 flex items-center justify-center">
+                  <Instagram className="w-6 h-6 text-primary-foreground opacity-70 md:opacity-0 md:group-hover:opacity-100 md:group-focus-visible:opacity-100 transition-opacity duration-300" aria-hidden="true" />
                 </div>
-              </motion.a>
+              </motion.button>
             ))}
           </div>
+
+          <Dialog open={selectedImage !== null} onOpenChange={(open) => !open && setSelectedImage(null)}>
+            <DialogContent className="w-[calc(100%-2rem)] max-w-4xl border-border bg-background p-3 sm:p-4">
+              <DialogTitle className="sr-only">Foto do torneio ampliada</DialogTitle>
+              <DialogDescription className="sr-only">
+                Visualização ampliada do registro selecionado. Use o botão fechar para voltar à galeria.
+              </DialogDescription>
+              <img
+                src={instagramImages[selectedImage ?? 0]}
+                alt={`Registro de torneio anterior ${(selectedImage ?? 0) + 1} ampliado`}
+                className="max-h-[80svh] w-full object-contain"
+              />
+            </DialogContent>
+          </Dialog>
         </div>
       </section>
 
-      {/* Featured Collection */}
-      <section className="py-10 md:py-14 overflow-x-hidden">
+      {/* Apoio */}
+      <section className="py-8 md:py-10 overflow-x-hidden bg-linen">
         <div className="container-full">
           <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
             <motion.div
@@ -236,13 +235,13 @@ const Index = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className=""
             >
               <img
-                src="/imgs/apoio.png" alt={featuredCollection.name}
-                className="w-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"
+                src="/imgs/apoio.png"
+                alt="Patrocinadora Ouro do Desafio de Xadrez"
+                loading="lazy"
+                className="w-full object-cover"
               />
-              <div className="absolute inset-0"/>
             </motion.div>
 
             <motion.div
@@ -254,50 +253,55 @@ const Index = () => {
             >
               <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-primary mb-4">Apoio</p>
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Patrocinadora Ouro do evento.</h2>
-              <p className="text-muted-foreground leading-relaxed mb-8 mx-auto md:mx-0">Uma parceria de longa data que contribui para tornar este evento possível.</p>
-              <Button asChild size="lg" className="rounded-none px-10 py-6 text-sm tracking-[0.15em] uppercase btn-premium">
-                <Link to="/#">⭐⭐⭐⭐⭐</Link>
-              </Button>
+              <p className="text-muted-foreground leading-relaxed mb-6 mx-auto md:mx-0">Uma parceria de longa data que contribui para tornar este evento possível.</p>
+              <div className="flex justify-center md:justify-start gap-2 text-primary" aria-hidden="true">
+                {Array.from({ length: 5 }).map((_, index) => (
+                  <Star key={index} className="w-6 h-6 md:w-7 md:h-7" fill="currentColor" />
+                ))}
+              </div>
             </motion.div>
           </div>
         </div>
       </section>
-      
 
-      {/* Organização */}      
-      <section className="py-10 md:py-14 overflow-x-hidden">
+      {/* Organização */}
+      <section className="py-8 md:py-10 overflow-x-hidden">
         <div className="container-full">
           <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="relative group mx-auto"
-            >
-              <img src="/imgs/organizacao.png" alt={featuredCollection.name} 
-              className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
-              <div className="absolute inset-0" />
-            </motion.div>
-
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
+              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+              className="relative mx-auto md:order-2"
+            >
+              <img
+                src="/imgs/organizacao.png"
+                alt="Professor Wagner Vortmann, organizador do evento"
+                loading="lazy"
+                className="w-full max-w-md md:max-w-none object-cover"
+              />
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.15, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="text-center md:text-left"
+              className="text-center md:text-left md:order-1"
             >
               <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-primary mb-4">Organização</p>
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Professor Wagner Vortmann</h2>
-              <p className="text-muted-foreground leading-relaxed mb-8 max-w-md mx-auto md:mx-0">Juntos somos mais fortes.</p>
-              <Button asChild size="lg" className="rounded-none px-10 py-6 text-sm tracking-[0.15em] uppercase btn-premium">
-                <Link to="/#">👑👑👑👑👑</Link>
-              </Button>
+              <p className="text-muted-foreground leading-relaxed mb-6 max-w-md mx-auto md:mx-0">Juntos somos mais fortes.</p>
+              <div className="flex justify-center md:justify-start gap-2 text-primary" aria-hidden="true">
+                {Array.from({ length: 5 }).map((_, index) => (
+                  <Crown key={index} className="w-6 h-6 md:w-7 md:h-7" />
+                ))}
+              </div>
             </motion.div>
           </div>
         </div>
       </section>
-
     </Layout>
   );
 };

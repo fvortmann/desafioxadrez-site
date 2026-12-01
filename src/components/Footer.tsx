@@ -31,11 +31,11 @@ export const Footer = () => {
       {/* Text */}
       {/* container-full py-3 flex flex-col md:flex-row justify-center items-center */}
       <div className="border-t border-background/10">
-        <div className="container-full py-4 justify-center items-center text-sm text-background/50">
-          <center>
-              Realização: Associação Esportiva Vencer Pela Estratégia / CNPJ: 16.924.853/0001-50 <br/>
-              Organização: Professor Wagner Vortmann / CNPJ: 44.991.869/0001-10
-          </center>
+        <div className="container-full py-4 text-center text-sm text-background/50">
+          <p>
+            Realização: Associação Esportiva Vencer Pela Estratégia / CNPJ: 16.924.853/0001-50<br />
+            Organização: Professor Wagner Vortmann / CNPJ: 44.991.869/0001-10
+          </p>
         </div>
       </div>
 
@@ -73,7 +73,7 @@ export const Footer = () => {
                   <Link to="/programacao" className="text-sm text-background/60 hover:text-background transition-colors duration-300">INFORMAÇÕES</Link>
                 </li>
                 <li>
-                  <Link to="/#" className="text-sm text-background/60 hover:text-background transition-colors duration-300">FOTOS DE TORNEIOS</Link>
+                  <Link to="/fotos" className="text-sm text-background/60 hover:text-background transition-colors duration-300">FOTOS DE TORNEIOS</Link>
                 </li>
                 <li>
                   <Link to="/esg" className="text-sm text-background/60 hover:text-background transition-colors duration-300">ESG</Link>
@@ -135,13 +135,8 @@ export const Footer = () => {
 
       {/* Bottom bar */}
       <div className="border-t border-background/10">
-        <div className="container-full py-6 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-xs text-background/30">© {new Date().getFullYear()} - All rights reserved.</p>
-          <div className="flex gap-8">
-            <a href="#" className="text-xs text-background/30 hover:text-background/60 transition-colors duration-300">Privacy Policy</a>
-            <a href="#" className="text-xs text-background/30 hover:text-background/60 transition-colors duration-300">Terms of Service</a>
-            <a href="#" className="text-xs text-background/30 hover:text-background/60 transition-colors duration-300">Cookie Policy</a>
-          </div>
+        <div className="container-full py-6 text-center">
+          <p className="text-xs text-background/30">© {new Date().getFullYear()} - Todos os direitos reservados.</p>
         </div>
       </div>
 

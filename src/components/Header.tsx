@@ -102,7 +102,7 @@ export const Header = () => {
             </NavigationMenu>
 
             <Link
-              to="/#"
+              to="/fotos"
               className="inline-flex items-center gap-2 text-xs font-medium tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground transition-colors duration-300 link-underline"
             >
               <Camera className="w-4 h-4 shrink-0" aria-hidden="true" />
