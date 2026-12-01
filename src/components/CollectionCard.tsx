@@ -61,7 +61,7 @@ export const CollectionCard = ({ collection, index = 0, variant = "default" }: C
             </div>
 
             {/* Arrow indicator */}
-            <div className="flex items-center gap-2 mt-4 opacity-100 translate-y-0 transition-all duration-500 delay-150">
+            <div className="flex items-center gap-2 mt-4 opacity-100 translate-y-0 md:opacity-0 md:translate-y-4 md:group-hover:opacity-100 md:group-hover:translate-y-0 transition-all duration-500 delay-150">
               <span className="text-xs font-medium tracking-[0.15em] uppercase text-white/90">
                 Saiba mais...
               </span>
