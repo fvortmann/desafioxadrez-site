@@ -22,7 +22,7 @@ const Inscricoes = () => {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: EASE as const }}
+            transition={{ duration: 0.7, ease: EASE }}
           >            
             <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">Inscrições</h1>            
           </motion.div>

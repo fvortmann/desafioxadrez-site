@@ -1,11 +1,30 @@
-import logoAsset from "@/assets/logo-desafio-de-xadrez.png";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+import { z } from "zod";
+import { toast } from "sonner";
+import logoAsset from "@/assets/logo-desafio-de-xadrez.png";
 
 const WHATSAPP_NUMBER = "5521999092345";
-const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá! Gostaria de adicionar meu e-mail para informações sobre o Desafio de Xadrez.")}`;
+const newsletterEmailSchema = z.string().trim().min(1, "Informe seu e-mail.").max(255, "O e-mail deve ter no máximo 255 caracteres.").email("Informe um e-mail válido.");
 
 export const Footer = () => {
+  const [newsletterEmail, setNewsletterEmail] = useState("");
+
+  const handleNewsletterSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const parsedEmail = newsletterEmailSchema.safeParse(newsletterEmail);
+
+    if (!parsedEmail.success) {
+      toast.error(parsedEmail.error.errors[0].message);
+      return;
+    }
+
+    const message = `Olá! Gostaria de assinar a newsletter do Desafio de Xadrez. Meu e-mail: ${parsedEmail.data}`;
+    const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    window.open(waUrl, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <footer className="bg-foreground text-background">
 
@@ -89,16 +108,20 @@ export const Footer = () => {
                 <p className="text-[10px] font-semibold tracking-[0.3em] uppercase text-background/40 mb-3">
                   Newsletter
                 </p>
-                <form className="flex gap-0 w-full" onSubmit={(e) => e.preventDefault()}>                  
+                <form className="flex gap-0 w-full" onSubmit={handleNewsletterSubmit} noValidate>
                   <input
                     type="email"
                     placeholder="Informe seu email"
                     aria-label="Seu e-mail"
+                    autoComplete="email"
+                    maxLength={255}
+                    value={newsletterEmail}
+                    onChange={(event) => setNewsletterEmail(event.target.value)}
                     className="min-w-0 flex-1 h-11 px-3 text-sm bg-background/5 border border-background/15 text-background placeholder:text-background/30 focus:outline-none focus:border-background/40 transition-colors"
                   />
                   <button
                     type="submit"
-                    aria-label="Assinar newsletter"
+                    aria-label="Assinar newsletter pelo WhatsApp"
                     className="shrink-0 h-11 px-4 text-sm font-medium bg-background text-foreground hover:bg-background/90 transition-colors"
                   >
                     <ArrowRight className="w-4 h-4" />
