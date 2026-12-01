@@ -43,7 +43,7 @@ const Inscricoes = () => {
             </h2>
 
             <Button asChild variant="outline" size="lg" className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto">
-              <Link to="https://forms.gle/HcQH4sU5BVHoNKpb6" target="_blank">Click aqui para fazer a inscrição!<ArrowRight className="ml-3 w-4 h-4" /></Link>
+              <Link to="https://forms.gle/HcQH4sU5BVHoNKpb6" target="_blank">CLIQUE AQUI PARA FAZER A INSCRIÇÃO!<ArrowRight className="ml-3 w-4 h-4" /></Link>
             </Button>
 
             <div className="mx-auto space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
