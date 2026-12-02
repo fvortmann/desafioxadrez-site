@@ -11,6 +11,7 @@ import Programacao from "./pages/Programacao";
 import Regulamento from "./pages/Regulamento";
 import Inscricoes from "./pages/Inscricoes";
 import Esg from "./pages/Esg";
+import Fotos from "./pages/Fotos";
 import About from "./pages/About";
 import Cart from "./pages/Cart";
 import Checkout from "./pages/Checkout";
@@ -36,6 +37,7 @@ const App = () => (
           <Route path="/inscricoes" element={<Inscricoes />} />
           <Route path="/fotos" element={<About />} />
           <Route path="/esg" element={<Esg />} />
+          <Route path="/fotos" element={<Fotos />} />
           <Route path="/contato" element={<Contato />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/checkout" element={<Checkout />} />
