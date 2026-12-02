@@ -14,8 +14,8 @@ export function spaFallback(): Plugin {
     closeBundle() {
       if (!outputDirectory) return;
       copyFileSync(
-        resolve(outputDirectory, "index.html"),
-        resolve(outputDirectory, "404.html"),
+        // resolve(outputDirectory, "index.html"),
+        // resolve(outputDirectory, "404.html"),
       );
     },
   };
