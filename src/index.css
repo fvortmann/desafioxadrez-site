@@ -543,6 +543,21 @@
 }
 
 /* Moldura discreta para fotos editoriais: canto e sombra do próprio tema */
+.medal-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  border: 1px solid hsl(var(--border));
+}
+.medal-gold { background: hsl(43 70% 88%); color: hsl(40 75% 32%); }
+.medal-silver { background: hsl(220 10% 90%); color: hsl(220 8% 38%); }
+.medal-bronze { background: hsl(25 55% 86%); color: hsl(22 55% 34%); }
+.medal-participation { background: hsl(var(--muted)); color: hsl(var(--muted-foreground)); }
+
 .photo-frame {
   border-radius: var(--radius);
   border: 1px solid hsl(var(--border));
