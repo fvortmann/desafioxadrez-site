@@ -175,7 +175,7 @@ const Programacao = () => {
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-3 gap-10 md:gap-12 lg:gap-20 max-w-4xl mx-auto">
+          <div className="grid grid-cols-3 gap-2 sm:gap-8 md:gap-12 lg:gap-20 max-w-4xl mx-auto">
             {[
               {
                 titulo: "Partida",
@@ -201,11 +201,11 @@ const Programacao = () => {
                 transition={{ duration: 0.7, delay: coluna.delay }}
                 className="text-center"
               >
-                <h3 className="font-serif text-2xl md:text-3xl text-foreground mb-4">
+                <h3 className="font-serif text-lg md:text-2xl lg:text-3xl text-foreground mb-3 md:mb-4">
                   {coluna.titulo}
                 </h3>
-                <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
-                <ul className="font-sans text-base md:text-lg leading-[2] text-foreground/85 tabular-nums">
+                <div className="w-6 h-px bg-primary/30 mx-auto mb-3 md:mb-5" />
+                <ul className="font-sans text-sm sm:text-base md:text-lg leading-[2] text-foreground/85 tabular-nums">
                   {coluna.itens.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
