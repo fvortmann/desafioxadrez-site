@@ -111,7 +111,7 @@ const Programacao = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.15, ease: EASE }}
-              className="text-center md:text-left order-2 md:order-1"
+              className="text-center order-2 md:order-1"
             >
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">
                 Categorias
