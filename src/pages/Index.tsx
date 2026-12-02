@@ -189,7 +189,8 @@ const Index = () => {
               <motion.button
                 key={image}
                 type="button"
-                onClick={() => setSelectedImage(index)}
+                {/* onClick={() => setSelectedImage(index)} */}
+                onclick="document.location='/fotos'"
                 aria-label={`Ampliar foto do torneio ${index + 1}`}
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
