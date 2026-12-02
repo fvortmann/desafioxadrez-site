@@ -1,6 +1,6 @@
 import logoAsset from "@/assets/logo-desafio-de-xadrez.png";
 import { Link } from "react-router-dom";
-import { Camera, House, Info, Leaf, Mail, Menu, ShoppingBag, X } from "lucide-react";
+import { Camera, HeartHandshake, House, Info, Mail, Menu, ShoppingBag, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { collections } from "@/data/products";
@@ -109,7 +109,7 @@ export const Header = () => {
               FOTOS DE TORNEIOS
             </Link>
             {[
-              { to: "/esg", label: "ESG", icon: Leaf },
+              { to: "/esg", label: "ESG", icon: HeartHandshake },
               { to: "/contato", label: "CONTATO", icon: Mail },
             ].map((link) => (
               <Link
@@ -207,7 +207,7 @@ export const Header = () => {
                 <div className="pt-6 border-t border-border space-y-1">
                   {[
                     { to: "/#", label: "FOTOS DE TORNEIOS", icon: Camera },
-                    { to: "/esg", label: "ESG", icon: Leaf },
+                    { to: "/esg", label: "ESG", icon: HeartHandshake },
                     { to: "/contato", label: "CONTATO", icon: Mail },
                   ].map((link, i) => (
                     <motion.div
