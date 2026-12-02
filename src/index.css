@@ -542,6 +542,15 @@
   }
 }
 
+/* Moldura discreta para fotos editoriais: canto e sombra do próprio tema */
+.photo-frame {
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  box-shadow: 0 22px 45px -24px hsl(var(--charcoal) / 0.45),
+    0 4px 12px -6px hsl(var(--charcoal) / 0.18);
+  overflow: hidden;
+}
+
 /* Fundo azul semitransparente só na caixa do título e da descrição dos cards */
 .card-text-backdrop {
   --card-text-backdrop: 205 59% 25%;

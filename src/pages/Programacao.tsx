@@ -1,192 +1,217 @@
-import { useState } from "react";
-import { z } from "zod";
-import { Link } from "react-router-dom";
-import { Mail, Phone, Clock, MessageCircle, ArrowRight, ArrowDown, Instagram } from "lucide-react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import { Layout } from "@/components/Layout";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
-import { supabase } from "@/integrations/supabase/client";
-import { toast } from "sonner";
+
+const EASE = [0.25, 0.46, 0.45, 0.94] as const;
 
 const Programacao = () => {
-  
   return (
     <Layout>
-
       {/* Section Topo */}
-      {/* section className="relative h-[clamp(16rem,32vh,22rem)] md:h-[clamp(20rem,42vh,28rem)] overflow-hidden" */}
       <section className="relative h-[20vh] md:h-[28vh] overflow-hidden">
         <div className="absolute inset-0">
-          <img src="/imgs/contato.jpg" className="w-full h-full object-cover transition-opacity duration-700"/>
+          <img
+            src="/imgs/contato.jpg"
+            className="w-full h-full object-cover transition-opacity duration-700"
+          />
           <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 via-charcoal/20 to-charcoal/10" />
         </div>
         <div className="relative container-full h-full flex flex-col justify-end pb-6 md:pb-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-          >            
-            <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">Programação</h1>            
+            transition={{ duration: 0.7, ease: EASE }}
+          >
+            <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">
+              Programação
+            </h1>
           </motion.div>
         </div>
       </section>
 
       {/* Text Section */}
-      <section className="py-5 md:py-7 bg-linen">
+      <section className="py-6 md:py-8 bg-linen">
         <div className="container-narrow text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+            transition={{ duration: 0.8, ease: EASE }}
+            className="font-sans text-base md:text-lg lg:text-xl leading-[2] text-foreground/85 tabular-nums"
           >
-            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-0">
-              <p className="leading-[1.8]">
-              Data: 05/12 (Sábado) <br/>
-              Horário: 15h às 18h <br/>
-              Local: The British School - Botafogo <br/>
-              Rua Real Grandeza, 99 - Botafogo, Rio de Janeiro - RJ <br/>
-              </p>
-            </h2>
+            <p>
+              <span className="font-medium text-foreground">Data:</span> 05/12 (Sábado)
+            </p>
+            <p>
+              <span className="font-medium text-foreground">Horário:</span> 15h às 18h
+            </p>
+            <p>
+              <span className="font-medium text-foreground">Local:</span> The British School
+              &ndash; Botafogo
+            </p>
+            <p className="text-sm md:text-base lg:text-lg text-foreground/70">
+              Rua Real Grandeza, 99 &ndash; Botafogo, Rio de Janeiro &ndash; RJ
+            </p>
           </motion.div>
         </div>
       </section>
 
-      {/* Premiação */}      
-      <section className="py-5 md:py-7 overflow-x-hidden">
+      {/* Premiação */}
+      <section className="py-6 md:py-8 overflow-x-hidden">
         <div className="container-full">
           <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="relative group"
-            >              
-              <img src="/imgs/premiacao.jpg" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
-              <div className="absolute inset-0" />
+              transition={{ duration: 0.8, ease: EASE }}
+              className="relative group photo-frame"
+            >
+              <img
+                src="/imgs/premiacao.jpg"
+                className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"
+              />
             </motion.div>
 
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.8, delay: 0.15, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+              transition={{ duration: 0.8, delay: 0.15, ease: EASE }}
               className="text-center md:text-left"
             >
-              <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Premiação</h2>              
-              <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
-                <p className="text-muted-foreground leading-[1.5]">
-                1° Lugar: Medalha de ouro <br/>
-                2° Lugar: Medalha de prata <br/>
-                3° Lugar: Medalha de Bronze <br/>
-                4° Lugar em diante - Medalha de participação.
-                </p>
-              </h2>              
+              <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">
+                Premiação
+              </h2>
+              <ul className="font-sans text-base md:text-lg lg:text-xl leading-[2] text-foreground/85 tabular-nums">
+                <li>
+                  <span className="font-medium text-foreground">1º Lugar:</span> Medalha de ouro
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">2º Lugar:</span> Medalha de prata
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">3º Lugar:</span> Medalha de bronze
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">4º Lugar em diante</span> &ndash;
+                  Medalha de participação
+                </li>
+              </ul>
             </motion.div>
           </div>
         </div>
       </section>
 
-      {/* Categorias */}      
-      <section className="py-5 md:py-7 overflow-x-hidden bg-linen">
-        <div className="container-full text-center">
-          <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center text-center">
-            
+      {/* Categorias */}
+      <section className="py-6 md:py-8 overflow-x-hidden bg-linen">
+        <div className="container-full">
+          <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.8, delay: 0.15, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="text-center"
+              transition={{ duration: 0.8, delay: 0.15, ease: EASE }}
+              className="text-center md:text-left order-2 md:order-1"
             >
-              <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Categorias</h2>              
-              <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
-                <p className="text-muted-foreground leading-[1.5]">
-                A - Sub 06 masc/fem <br/> 
-                B - Sub 07 masc/fem <br/>
-                C - Sub 08 masc/fem <br/>
-                D - Sub 10 masc/fem <br/>
-                E - Sub 12 masc/fem <br/>
-                F - Sub 14 masc/fem <br/>
-                G - Sub 18 masc/fem <br/>
-                </p>
-              </h2>              
+              <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">
+                Categorias
+              </h2>
+              <ul className="font-sans text-base md:text-lg lg:text-xl leading-[2] text-foreground/85 tabular-nums">
+                <li>
+                  <span className="font-medium text-foreground">A</span> &ndash; Sub 06 masc/fem
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">B</span> &ndash; Sub 07 masc/fem
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">C</span> &ndash; Sub 08 masc/fem
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">D</span> &ndash; Sub 10 masc/fem
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">E</span> &ndash; Sub 12 masc/fem
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">F</span> &ndash; Sub 14 masc/fem
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">G</span> &ndash; Sub 18 masc/fem
+                </li>
+              </ul>
             </motion.div>
-            
+
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="relative group"
-            >              
-              <img src="/imgs/categoria.jpg" className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"/>
-              <div className="absolute inset-0" />
+              transition={{ duration: 0.8, ease: EASE }}
+              className="relative group photo-frame order-1 md:order-2"
+            >
+              <img
+                src="/imgs/categoria.jpg"
+                className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"
+              />
             </motion.div>
-
           </div>
         </div>
       </section>
 
       {/* Horários das Partidas */}
-      <section className="py-6 md:py-9">
+      <section className="py-8 md:py-10">
         <div className="container-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-5"
+            className="text-center mb-8"
           >
             <h2 className="font-serif text-4xl md:text-5xl text-foreground">
               Horários das Partidas
             </h2>
-            <span>&nbsp;</span>
-            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
-              ( 14h30 - Congresso Técnico )
-            </h2>
+            <p className="font-sans text-base md:text-lg text-muted-foreground tabular-nums mt-3">
+              (14h30 &ndash; Congresso Técnico)
+            </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-3 gap-16 md:gap-12 lg:gap-20">            
+          <div className="grid md:grid-cols-3 gap-10 md:gap-12 lg:gap-20 max-w-4xl mx-auto">
+            {[
+              {
+                titulo: "Partida",
+                itens: ["1ª Rodada", "2ª Rodada", "3ª Rodada", "4ª Rodada", "5ª Rodada"],
+                delay: 0.15,
+              },
+              {
+                titulo: "Início",
+                itens: ["15h00", "15h40", "16h20", "17h00", "17h30"],
+                delay: 0.3,
+              },
+              {
+                titulo: "Fim",
+                itens: ["15h30", "16h10", "16h50", "17h30", "18h00"],
+                delay: 0.45,
+              },
+            ].map((coluna) => (
               <motion.div
+                key={coluna.titulo}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: 0.15 }}
+                transition={{ duration: 0.7, delay: coluna.delay }}
                 className="text-center"
               >
-                <h2 className="font-serif text-2xl text-foreground mb-5">Partida</h2>
+                <h3 className="font-serif text-2xl md:text-3xl text-foreground mb-4">
+                  {coluna.titulo}
+                </h3>
                 <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
-                <p className="text-muted-foreground leading-[1.8]">1° Rodada <br/> 2° Rodada <br/> 3° Rodada <br/> 4° Rodada <br/> 5° Rodada</p>
+                <ul className="font-sans text-base md:text-lg leading-[2] text-foreground/85 tabular-nums">
+                  {coluna.itens.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: 0.30 }}
-                className="text-center"
-              >
-                <h2 className="font-serif text-2xl text-foreground mb-5">Início</h2>
-                <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
-                <p className="text-muted-foreground leading-[1.8]">15h00 <br/> 15h40 <br/> 16h20 <br/> 17h00 <br/> 17h30</p>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: 0.45 }}
-                className="text-center"
-              >
-                <h2 className="font-serif text-2xl text-foreground mb-5">Fim</h2>
-                <div className="w-8 h-px bg-primary/30 mx-auto mb-5" />
-                <p className="text-muted-foreground leading-[1.8]">15h30 <br/> 16h10 <br/> 16h50 <br/> 17h30 <br/> 18h00</p>
-              </motion.div>
+            ))}
           </div>
 
           <motion.div
@@ -194,37 +219,32 @@ const Programacao = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-5"
+            className="text-center mt-10"
           >
             <h2 className="font-serif text-3xl md:text-4xl text-foreground">
-              <br/>Premiação: 18h30
+              Premiação:{" "}
+              <span className="font-sans font-medium tabular-nums">18h30</span>
             </h2>
           </motion.div>
-          
-
-
         </div>
       </section>
 
-      {/* Detalhes */}      
-      <section className="py-6 md:py-9 bg-linen">
-        <div className="container-full">
+      {/* Detalhes */}
+      <section className="py-8 md:py-10 bg-linen">
+        <div className="container-narrow">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center"            
+            className="text-center mb-10"
           >
-            <h2 className="font-serif text-4xl md:text-5xl text-foreground">
-              Sub 06, 07 e 08:
+            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3">
+              Sub 06, 07 e 08
             </h2>
-            <span>&nbsp;</span>
-            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
-              <p className="text-muted-foreground leading-[1.5]">
+            <p className="font-sans text-base md:text-lg leading-[1.8] text-foreground/85 tabular-nums">
               Jogam com suas respectivas idades.
-              </p>
-            </h2>
+            </p>
           </motion.div>
 
           <motion.div
@@ -234,40 +254,44 @@ const Programacao = () => {
             transition={{ duration: 0.6 }}
             className="text-center"
           >
-            <h2 className="font-serif text-4xl md:text-5xl text-foreground">
-              Categorias de idades que jogam juntos no mesmo grupo:
+            <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3">
+              Categorias de idades que jogam juntas no mesmo grupo
             </h2>
-            <span>&nbsp;</span>
-            <h2 className="font-serif text-3xl md:text-4xl text-foreground">
-              <p className="text-muted-foreground leading-[1.5]">
-              Sub 10: 09 e 10 anos juntos; <br/>
-              Sub 12: 11 e 12 anos juntos; <br/>
-              Sub 14: 13 e 14 anos juntos; <br/>
-              Sub 18: 15, 16, 17 e 18 anos juntos.
-              </p>
-            </h2>
+            <ul className="font-sans text-base md:text-lg leading-[2] text-foreground/85 tabular-nums">
+              <li>
+                <span className="font-medium text-foreground">Sub 10:</span> 09 e 10 anos juntos
+              </li>
+              <li>
+                <span className="font-medium text-foreground">Sub 12:</span> 11 e 12 anos juntos
+              </li>
+              <li>
+                <span className="font-medium text-foreground">Sub 14:</span> 13 e 14 anos juntos
+              </li>
+              <li>
+                <span className="font-medium text-foreground">Sub 18:</span> 15, 16, 17 e 18 anos
+                juntos
+              </li>
+            </ul>
           </motion.div>
-
         </div>
       </section>
 
       {/* Medalhas */}
-      <section className="py-5 md:py-7">
+      <section className="py-6 md:py-8">
         <div className="container-narrow text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] as const }}
+            transition={{ duration: 0.8, ease: EASE }}
           >
-            <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-foreground leading-[1.3] mb-6">              
-              * As medalhas não são necessariamente de ouro, prata e bronze, mas tão somente representativas desses títulos. 
-            </h2>
+            <p className="font-sans text-sm md:text-base leading-[1.8] text-muted-foreground italic">
+              * As medalhas não são necessariamente de ouro, prata e bronze, mas tão somente
+              representativas desses títulos.
+            </p>
           </motion.div>
         </div>
       </section>
-
-      {/* class 'bg-linen' na tag section para ficar fundo beje */}
     </Layout>
   );
 };
