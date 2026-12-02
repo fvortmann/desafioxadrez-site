@@ -23,7 +23,7 @@ const Fotos = () => {
             transition={{ duration: 0.7, ease: EASE }}
           >
             <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl text-white mb-3 leading-[0.95]">
-              Fotos do Torneios
+              Fotos de Torneios
             </h1>
           </motion.div>
         </div>
