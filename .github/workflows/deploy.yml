@@ -1,3 +1,4 @@
+
 name: Deploy to GitHub Pages
 
 on:
@@ -22,23 +23,17 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Build project (images only)
-        run: |
-          rm -rf dist
-          mkdir -p dist
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
 
-          if [ -d public ]; then
-            find public -type f \( -iname "*.png" -o -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.webp" -o -iname "*.gif" -o -iname "*.svg" \) -exec cp --parents {} dist/ \;
-            if [ -d dist/public ]; then
-              cp -r dist/public/* dist/
-              rm -rf dist/public
-            fi
-          fi
+      - name: Install dependencies
+        run: npm install
 
-          if [ -d src/assets ]; then
-            mkdir -p dist/assets
-            find src/assets -type f \( -iname "*.png" -o -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.webp" -o -iname "*.gif" -o -iname "*.svg" \) -exec cp {} dist/assets/ \;
-          fi
+      - name: Build project
+        run: npm run build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
