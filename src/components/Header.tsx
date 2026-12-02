@@ -206,7 +206,7 @@ export const Header = () => {
                 </div>
                 <div className="pt-6 border-t border-border space-y-1">
                   {[
-                    { to: "/#", label: "FOTOS DE TORNEIOS", icon: Camera },
+                    { to: "/fotos", label: "FOTOS DE TORNEIOS", icon: Camera },
                     { to: "/esg", label: "ESG", icon: HeartHandshake },
                     { to: "/contato", label: "CONTATO", icon: Mail },
                   ].map((link, i) => (
