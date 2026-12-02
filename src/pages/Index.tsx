@@ -189,8 +189,8 @@ const Index = () => {
               <motion.button
                 key={image}
                 type="button"
-                {/* onClick={() => setSelectedImage(index)} */}
-                onclick="document.location='/fotos'"
+                {/* onClick={() => setSelectedImage(index)} */}                
+                onclick="function() {document.location='/fotos'}"
                 aria-label={`Ampliar foto do torneio ${index + 1}`}
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
@@ -250,7 +250,7 @@ const Index = () => {
               className="text-center md:text-left"
             >
               <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-primary mb-4">Apoio</p>
-              <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Patrocinadora Ouro do evento.</h2>
+              <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-foreground mb-6 leading-[0.95]">Realizador Ouro do evento.</h2>
               <p className="text-muted-foreground leading-relaxed mb-6 mx-auto md:mx-0">Uma parceria de longa data que contribui para tornar este evento possível.</p>
               <div className="flex justify-center md:justify-start gap-2 text-primary" aria-hidden="true">
                 {Array.from({ length: 5 }).map((_, index) => (
