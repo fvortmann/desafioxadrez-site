@@ -68,7 +68,7 @@ const Programacao = () => {
             >
               <img
                 src="/imgs/premiacao.jpg"
-                className="w-full max-w-md md:max-w-none object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-100"
+                className="w-full max-w-md md:max-w-none aspect-[500/333] object-cover object-top transition-transform duration-[1.5s] ease-out group-hover:scale-100"
               />
             </motion.div>
 
