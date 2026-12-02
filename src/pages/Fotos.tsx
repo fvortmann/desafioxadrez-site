@@ -41,7 +41,7 @@ const Fotos = () => {
             <h2 className="font-serif text-3xl md:text-[2.5rem] text-foreground leading-[1.15] mb-8 md:mb-10">
               As fotos do torneio estarão nesta página após o evento.
             </h2>
-            <div className="mx-auto max-w-3xl space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
+            <div className="mx-auto space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
               <p>*Somente os alunos que os responsáveis autorizaram tirar fotografia estarão no site.</p>
               <p>Fotos sem autorização serão borradas se o aluno aparecer com os amigos ou na plateia em geral.</p>
               <p>Não serão publicadas as fotos em que o jogador possa parecer desconfortável na imagem (situações embaraçosas, difíceis, Constrangedoras ou desagradáveis).</p>
@@ -60,7 +60,7 @@ const Fotos = () => {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: EASE }}
           >
-            <div className="mx-auto max-w-3xl space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
+            <div className="mx-auto space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
               <p>Além de seu caráter informativo, as fotos foram divulgadas no sentido de dar transparência ao evento.</p>
               <p>Conforme regulamento, após a inscrição, os participantes, por meio de seus representantes legais, autorizaram a utilização de imagem para divulgação do Desafio de Xadrez.</p>
               <p>Ressalta-se que o representante legal de cada jogador pode solicitar, em respeito ao Direito de Arena ou de Imagem do estudante, a não divulgação de fotos do competidor. Para tanto, basta comunicar a Organização.</p>
