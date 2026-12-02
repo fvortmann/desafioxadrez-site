@@ -179,7 +179,7 @@ const Index = () => {
             <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-4">
               @feitoComCarinho
             </h2>
-            <p className="text-muted-foreground max-w-md mx-auto">
+            <p className="text-base md:text-lg lg:text-xl text-muted-foreground leading-relaxed max-w-2xl md:max-w-3xl mx-auto">
               Inspire-se com as conquistas dos seus filhos, venha torcer por eles e compartilhar momentos especiais em um espaço acolhedor para celebrar cada etapa dessa jornada, que passa tão rápido. ;)
             </p>
           </motion.div>
