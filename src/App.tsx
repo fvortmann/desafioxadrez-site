@@ -35,7 +35,6 @@ const App = () => (
           <Route path="/programacao" element={<Programacao />} />
           <Route path="/regulamento" element={<Regulamento />} />
           <Route path="/inscricoes" element={<Inscricoes />} />
-          <Route path="/fotos" element={<About />} />
           <Route path="/esg" element={<Esg />} />
           <Route path="/fotos" element={<Fotos />} />
           <Route path="/contato" element={<Contato />} />
