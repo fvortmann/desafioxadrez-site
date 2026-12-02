@@ -13,10 +13,10 @@ export function spaFallback(): Plugin {
     },
     closeBundle() {
       if (!outputDirectory) return;
-      copyFileSync(
+      //copyFileSync(
         // resolve(outputDirectory, "index.html"),
         // resolve(outputDirectory, "404.html"),
-      );
+      //);
     },
   };
 }
