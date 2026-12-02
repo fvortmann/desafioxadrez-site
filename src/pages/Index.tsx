@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, ArrowDown, Crown, Instagram, Star } from "lucide-react";
 import { useRef, useState } from "react";
@@ -24,6 +25,8 @@ const Index = () => {
   });
   const heroImageY = useTransform(scrollYProgress, [0, 1], ["0%", "20%"]);
   const heroOpacity = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
+
+  const navigate = useNavigate();
 
   const instagramImages = [
     "/imgs/T1_W400.jpg",
@@ -184,13 +187,13 @@ const Index = () => {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-4">
+          <div className="grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-4">            
             {instagramImages.map((image, index) => (
               <motion.button
                 key={image}
                 type="button"
-                {/* onClick={() => setSelectedImage(index)} */}                
-                onclick="function() {document.location='/fotos'}"
+                // onClick={() => setSelectedImage(index)}
+                onClick={() => navigate("/fotos")}
                 aria-label={`Ampliar foto do torneio ${index + 1}`}
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
