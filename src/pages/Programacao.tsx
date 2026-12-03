@@ -67,7 +67,7 @@ const Programacao = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: i * 0.1, ease: EASE }}
-                className="bg-background rounded-[var(--radius)] border border-border p-5 md:p-6 text-center shadow-sm"
+                className="bg-background rounded-[var(--radius)] border border-border p-5 md:p-2 text-center shadow-sm"
               >
                 <c.icon className="w-6 h-6 md:w-7 md:h-7 text-primary mx-auto mb-3" strokeWidth={1.5} />
                 <p className="font-sans text-xs md:text-sm uppercase tracking-[0.2em] text-muted-foreground mb-1">
