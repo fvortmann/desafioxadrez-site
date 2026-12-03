@@ -319,7 +319,7 @@ const Programacao = () => {
             </p>
             <Button asChild size="lg" className="font-sans tracking-wider">
               <Link to="/inscricoes">
-                GARANTIR INSCRIÇÃO NO TORNEIO <ArrowRight className="w-4 h-4 ml-1" />
+                GARANTIR INSCRIÇÃO<ArrowRight className="w-4 h-4 ml-1" />
               </Link>
             </Button>
           </motion.div>
