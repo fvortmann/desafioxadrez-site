@@ -11,7 +11,7 @@ const MAPS_URL =
 const infoCards = [
   { icon: CalendarDays, label: "Data", value: "05/12", extra: "Sábado" },
   { icon: Clock, label: "Horário", value: "15h às 18h", extra: "Congresso técnico às 14h30" },
-  { icon: MapPin, label: "Local", value: "The British School", extra: "Rua Real Grandeza, 99 – Botafogo, RJ", link: true },
+  { icon: MapPin, label: "Local", value: "The British School", extra: "Rua Real Grandeza, 99, Botafogo, RJ", link: true },
 ];
 
 const premios = [
@@ -251,9 +251,9 @@ const Programacao = () => {
             transition={{ duration: 0.6 }}
             className="text-center mt-10"
           >
-            <h2 className="font-serif text-3xl md:text-4xl text-foreground">
+            <h2 className="font-serif text-2xl md:text-3xl text-foreground">
               Premiação:{" "}
-              <span className="font-sans font-medium tabular-nums">18h30</span>
+              <span className="font-sans font-medium tabular-nums">18h00</span>
             </h2>
           </motion.div>
         </div>

@@ -46,6 +46,11 @@ const Inscricoes = () => {
               <Link to="https://forms.gle/HcQH4sU5BVHoNKpb6" target="_blank">CLIQUE AQUI PARA FAZER A INSCRIÇÃO!<ArrowRight className="ml-3 w-4 h-4" /></Link>
             </Button>
 
+            <Button asChild size="lg" className="font-sans tracking-wider">
+              <Link to="/https://forms.gle/HcQH4sU5BVHoNKpb6">CLIQUE AQUI PARA FAZER A INSCRIÇÃO!<ArrowRight className="w-4 h-4 ml-1" />
+              </Link>
+            </Button>
+
             <div className="mx-auto space-y-5 md:space-y-6 text-lg md:text-xl lg:text-2xl leading-relaxed text-foreground">
               <br/>
               <p>*O botão acima trata de informações de dados do/a atleta, dados do responsável e envio de comprovante de pagamento da taxa de inscrição no torneio.</p>
