@@ -72,7 +72,7 @@ const Index = () => {
               transition={{ duration: 1, delay: 0.3, ease: [0.25, 0.46, 0.45, 0.94] as const }}
               className="tournament-text relative min-w-0 text-center lg:order-1"
             >
-              <h1 className="tournament-title font-serif font-bold whitespace-nowrap text-primary-foreground">
+              <h1 className="tournament-title font-serif font-bold text-primary-foreground">
                 Desafio de Xadrez
               </h1>
               <p className="tournament-details text-primary-foreground/90 max-w-xl mx-auto whitespace-pre-line">
@@ -83,7 +83,7 @@ const Index = () => {
                 <strong>The British School - Botafogo</strong>
                 {"\nRua Real Grandeza, 99 - Botafogo\nRio de Janeiro - RJ."}
               </p>
-              <div className="flex flex-col items-center sm:flex-row sm:justify-center gap-4">
+              <div className="tournament-registration flex flex-col items-center sm:flex-row sm:justify-center gap-4">
                 <Button
                   asChild
                   size="lg"

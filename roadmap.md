@@ -6,3 +6,4 @@
 - [x] Permitir ampliar as fotos dos torneios e remover ações vazias de Apoio e Organização.
 - [x] Revisar textos e links sem destino do rodapé.
 - [x] Verificar computador, tablet e celular, incluindo navegação e ausência de rolagem lateral.
+- [x] Aplicar e conferir abertura em três colunas no celular deitado, preservando celular em pé e computador.
