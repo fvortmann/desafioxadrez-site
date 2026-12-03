@@ -42,12 +42,12 @@ const Inscricoes = () => {
               Inscrições pelo "Google Forms" ao clicar no botão abaixo:
             </h2>
 
-            <Button asChild variant="outline" size="lg" className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto">
+            {/*<Button asChild variant="outline" size="lg" className="rounded-none px-6 md:px-10 py-6 text-sm tracking-[0.15em] uppercase whitespace-normal h-auto">
               <Link to="https://forms.gle/HcQH4sU5BVHoNKpb6" target="_blank">CLIQUE AQUI PARA FAZER A INSCRIÇÃO!<ArrowRight className="ml-3 w-4 h-4" /></Link>
-            </Button>
+            </Button>*/}
 
             <Button asChild size="lg" className="font-sans tracking-wider">
-              <Link to="/https://forms.gle/HcQH4sU5BVHoNKpb6">CLIQUE AQUI PARA FAZER A INSCRIÇÃO!<ArrowRight className="w-4 h-4 ml-1" />
+              <Link to="https://forms.gle/HcQH4sU5BVHoNKpb6">CLIQUE AQUI PARA INSCRIÇÃO!<ArrowRight className="w-4 h-4 ml-1" />
               </Link>
             </Button>
 
