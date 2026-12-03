@@ -253,7 +253,7 @@ const Programacao = () => {
           >
             <h2 className="font-serif text-2xl md:text-3xl text-foreground">
               Premiação:{" "}
-              <span className="font-sans font-medium tabular-nums">18h00</span>
+              <span className="font-sans font-medium tabular-nums text-[length:0.85em]">18h00</span>
             </h2>
           </motion.div>
         </div>
