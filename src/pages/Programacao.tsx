@@ -245,27 +245,6 @@ const Programacao = () => {
           </motion.div>
 
           <motion.div
-                key={coluna.titulo}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: coluna.delay }}
-                className="text-center"
-              >
-                <h3 className="font-serif text-lg md:text-2xl lg:text-3xl text-foreground mb-3 md:mb-4">
-                  {coluna.titulo}
-                </h3>
-                <div className="w-6 h-px bg-primary/30 mx-auto mb-3 md:mb-5" />
-                <ul className="font-sans text-sm sm:text-base md:text-lg leading-[2] text-foreground/85 tabular-nums">
-                  {coluna.itens.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </motion.div>
-            ))}
-          </div>
-
-          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
