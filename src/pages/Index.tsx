@@ -76,10 +76,10 @@ const Index = () => {
                 Desafio de Xadrez
               </h1>
               <p className="tournament-details text-primary-foreground/90 max-w-xl mx-auto whitespace-pre-line">
-                <strong>{"​Categorias: 6 à 18 anos"}</strong>
-                {"\n(Separadas por idades)\n\n"}
                 <strong>05 de dezembro (Sábado)</strong>
                 {"\n15h às 18h00\n\n"}
+                <strong>{"​Categorias: 6 à 18 anos"}</strong>
+                {"\n(Separadas por idades)\n\n"}
                 <strong>The British School - Botafogo</strong>
                 {"\nRua Real Grandeza, 99 - Botafogo\nRio de Janeiro - RJ."}
               </p>
