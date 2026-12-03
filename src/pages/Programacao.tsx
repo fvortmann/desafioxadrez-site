@@ -249,11 +249,11 @@ const Programacao = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center mt-5"
+            className="text-center mt-10"
           >
             <h2 className="font-serif text-2xl md:text-3xl text-foreground">
               Premiação:{" "}
-              <span className="font-sans font-medium tabular-nums" style="font-size:20px">18h00</span>
+              <span className="font-sans font-medium tabular-nums text-[length:0.85em]">18h00</span>
             </h2>
           </motion.div>
         </div>
