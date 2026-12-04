@@ -56,7 +56,7 @@ const Index = () => {
           style={{ opacity: heroOpacity }}
         >
           <div className="tournament-layout relative">
-            <div className="tournament-badge lg:order-2">
+            <div className="tournament-badge">
               <motion.img
                 src="/imgs/selo.png"
                 alt="Selo Chess Competition do torneio na The British School"
@@ -70,7 +70,7 @@ const Index = () => {
               initial={{ opacity: 0, y: 50 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.3, ease: [0.25, 0.46, 0.45, 0.94] as const }}
-              className="tournament-text relative min-w-0 text-center lg:order-1"
+              className="tournament-text relative min-w-0 text-center"
             >
               <h1 className="tournament-title font-serif font-bold text-primary-foreground">
                 Desafio de Xadrez
