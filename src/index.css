@@ -319,8 +319,8 @@
     }
   }
 
-  /* Three-column opening across landscape phones, tablets and desktops. */
-  @media (orientation: landscape) {
+  /* Three-column opening only while the hamburger navigation is active. */
+  @media (orientation: landscape) and (max-width: 1279px) {
     .tournament-opening-content {
       padding-top: 80px;
       padding-bottom: 24px;
@@ -377,7 +377,7 @@
     }
   }
 
-  @media (orientation: landscape) and (min-width: 768px) and (min-height: 551px) {
+  @media (orientation: landscape) and (min-width: 768px) and (max-width: 1279px) and (min-height: 551px) {
     .tournament-opening-content {
       padding-top: 104px;
       padding-bottom: 48px;
@@ -411,7 +411,7 @@
     }
   }
 
-  @media (orientation: landscape) and (min-width: 1024px) and (min-height: 551px) {
+  @media (orientation: landscape) and (min-width: 1024px) and (max-width: 1279px) and (min-height: 551px) {
     .tournament-badge {
       width: min(420px, 60svh, 100%);
     }
@@ -422,16 +422,6 @@
 
     .tournament-details {
       font-size: 20px;
-    }
-  }
-
-  @media (orientation: landscape) and (min-width: 1440px) and (min-height: 551px) {
-    .tournament-badge {
-      width: min(480px, 60svh, 100%);
-    }
-
-    .tournament-title {
-      font-size: 64px;
     }
   }
 

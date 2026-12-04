@@ -1,5 +1,5 @@
 - Keep all images, fonts and media as files inside the repo (`src/assets/` imports or `public/`), never CDN `.asset.json` pointers or hotlinked URLs — the site is deployed to GitHub Pages, where Lovable's asset CDN paths don't resolve.
 - Keep tournament opening sizing in scoped global CSS with width and height breakpoints so the badge, details and registration button fit the initial viewport without affecting other pages.
-- Use the opening's three-column layout on all landscape screens; nested grid areas separate title/action from details without duplicating content, while scoped width/height breakpoints scale typography and the badge and preserve portrait layouts.
+- Scope the opening's nested three-column landscape grid to the hamburger navigation breakpoint (below 1280px); retain the default two-column layout with full navigation and preserve portrait layouts, without duplicating content.
 - Use the shared InstitutionalPage within Layout for simple institutional routes; keep unprovided content as a neutral pending notice rather than inventing organization claims or contact details.
 - Generate `404.html` as an exact copy of `index.html` in Vite's resolved output directory via a build-only plugin in both modes; keep CLI build scripts Vite-only so preview configuration arguments reach Vite.
